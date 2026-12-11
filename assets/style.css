@@ -1135,3 +1135,33 @@ details p {
 @media (max-width: 720px) {
   .site-header nav { width: 100%; gap: 10px 18px; }
 }
+
+/* Notes shares MET's page structure, with its own purple accent. */
+.notes-page {
+  --accent: #7545b7;
+  --accent-hover: #58318d;
+  --accent-soft: #f0eafa;
+  --button-bg: #7545b7;
+  --button-hover: #58318d;
+}
+:root[data-theme="dark"] .notes-page {
+  --accent: #cfb2f4;
+  --accent-hover: #e6d4fb;
+  --accent-soft: #2d233e;
+}
+.notes-page .met-hero h1 em { color: var(--accent); }
+.notes-hero-screen img {
+  border: 1px solid var(--line);
+  border-radius: 26px;
+}
+.notes-page .showcase-item img { aspect-ratio: 9 / 16; }
+.notes-page .showcase-track {
+  scroll-padding-inline: max(48px, calc((100vw - 1180px) / 2));
+}
+@media (max-width: 720px) {
+  .notes-page .showcase-track { scroll-padding-inline: 20px; }
+}
+.notes-page .showcase-track:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}

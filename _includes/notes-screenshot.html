@@ -1,0 +1,4 @@
+<picture{% if include.class %} class="{{ include.class }}"{% endif %}>
+  {% if include.screen == 'home' %}<source data-dark-source media="(prefers-color-scheme: dark)" srcset="{{ '/assets/images/notes/dark-360.webp' | relative_url }} 360w, {{ '/assets/images/notes/dark-720.webp' | relative_url }} 720w" sizes="{{ include.sizes | default: '(max-width: 720px) 70vw, 315px' }}">{% endif %}
+  <img src="{{ '/assets/images/notes/' | append: include.screen | append: '-720.webp' | relative_url }}" srcset="{{ '/assets/images/notes/' | append: include.screen | append: '-360.webp' | relative_url }} 360w, {{ '/assets/images/notes/' | append: include.screen | append: '-720.webp' | relative_url }} 720w" sizes="{{ include.sizes | default: '(max-width: 720px) 70vw, 315px' }}" width="720" height="1280" loading="{{ include.loading | default: 'lazy' }}" decoding="async" alt="{{ include.alt | escape }}">
+</picture>

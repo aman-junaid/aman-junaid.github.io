@@ -9,7 +9,7 @@
   <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
   <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
   <meta property="og:type" content="{% if page.collection == 'guides' %}article{% else %}website{% endif %}">
-  <link rel="icon" href="{{ '/assets/images/met-icon.png' | relative_url }}?v=tally" type="image/png">
+  <link rel="icon" href="{{ page.icon | default: '/assets/images/met-icon.png' | relative_url }}?v=tally" type="image/png">
   <script src="{{ "/assets/theme.js" | relative_url }}"></script>
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>

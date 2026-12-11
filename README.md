@@ -45,6 +45,16 @@ Global layout and navigation: `_layouts/default.html`. Article layout: `_layouts
 
 ## Local preview
 
+The Notes product page lives in `_apps/notes.md` at `/apps/notes/`, alongside
+MET. Both the homepage and Apps listing link to it. Its responsive screenshots
+are in `assets/images/notes/`, rendered by `_includes/notes-screenshot.html`.
+The Home preview follows the site's light/dark setting; other screenshots show
+their captured appearance. The images come from the Notes V 2.2 sample UI
+captures prepared on 9 December 2026 in the Android project's
+`workfiles/play-store/raw/` folder. They contain fictional notes. Page copy is
+grounded in that project's `APP_SPECIFICATION.md`; keep it aligned with the
+available app release when updating the page.
+
 With a supported Ruby environment and Bundler:
 
 ```sh
