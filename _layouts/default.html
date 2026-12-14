@@ -20,6 +20,7 @@
     <nav aria-label="Main navigation">
       <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Home</a>
       <a href="{{ '/apps/' | relative_url }}" {% if page.url contains '/apps' %}aria-current="page"{% endif %}>Apps</a>
+      <a href="{{ '/search/' | relative_url }}" {% if page.url == '/search/' %}aria-current="page"{% endif %}>Search</a>
       <a href="{{ '/#about' | relative_url }}">About</a>
       <a class="nav-download" href="mailto:amaan.wamiq@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
       <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode" hidden><span class="theme-switch" aria-hidden="true"></span><span>Dark mode</span></button>

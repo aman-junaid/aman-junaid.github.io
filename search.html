@@ -1,0 +1,38 @@
+---
+title: Search
+description: Find apps, guides, and information on Aman Junaid’s site.
+permalink: /search/
+---
+<section class="wrap search-page" aria-labelledby="search-title">
+  <h1 id="search-title">Search the site</h1>
+  <form class="site-search-form" role="search" aria-label="Site search" action="{{ '/search/' | relative_url }}" method="get" hidden>
+    <label for="site-query">Search apps and guides</label>
+    <div class="site-search-fields">
+      <input id="site-query" name="q" type="search" maxlength="160" required>
+      <button class="button primary" type="submit">Search</button>
+    </div>
+  </form>
+  <noscript><p>Search needs JavaScript. Browse the <a href="{{ '/apps/' | relative_url }}">apps</a> or <a href="{{ '/apps/met/guides/' | relative_url }}">MET guides</a>.</p></noscript>
+  <p class="site-search-status" role="status"></p>
+  <ul class="site-search-results" aria-label="Search results" hidden></ul>
+</section>
+{%- assign documents = site.apps | concat: site.guides | concat: site.pages -%}
+<script id="site-search-index" type="application/json">
+[
+  {%- assign separator = '' -%}
+  {%- for entry in documents -%}
+    {%- if entry.url == '/404.html' or entry.url == '/search/' -%}{%- continue -%}{%- endif -%}
+    {%- assign title = entry.title -%}
+    {%- if entry.url == '/' -%}{%- assign title = site.title -%}{%- endif -%}
+    {%- unless title -%}{%- continue -%}{%- endunless -%}
+    {{ separator }}{
+      "title": {{ title | jsonify | replace: '<', '\u003c' }},
+      "description": {{ entry.description | default: '' | jsonify | replace: '<', '\u003c' }},
+      "url": {{ entry.url | relative_url | jsonify }},
+      "body": {{ entry.content | markdownify | replace: '</', ' </' | strip_html | normalize_whitespace | jsonify | replace: '<', '\u003c' }}
+    }
+    {%- assign separator = ',' -%}
+  {%- endfor -%}
+]
+</script>
+<script defer src="{{ '/assets/search.js' | relative_url }}"></script>

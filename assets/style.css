@@ -1165,3 +1165,75 @@ details p {
   outline: 3px solid var(--accent);
   outline-offset: -3px;
 }
+
+.search-page {
+  max-width: 760px;
+  min-height: 52vh;
+  padding-block: clamp(40px, 8vw, 90px);
+}
+
+.search-page h1 {
+  margin-bottom: 26px;
+  font-size: clamp(38px, 6vw, 64px);
+}
+
+.site-search-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.site-search-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.site-search-fields input {
+  flex: 1 1 12rem;
+  min-width: 0;
+  padding: 10px 14px;
+  border: 1px solid var(--muted);
+  border-radius: 12px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+}
+
+.site-search-fields input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.site-search-fields button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.site-search-status {
+  color: var(--muted);
+  margin-top: 24px;
+  overflow-wrap: anywhere;
+}
+
+.site-search-results {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.site-search-results li {
+  padding-block: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.site-search-results h2 {
+  margin: 0 0 5px;
+  font-size: 22px;
+}
+
+.site-search-results p {
+  margin: 0;
+  color: var(--muted);
+}
