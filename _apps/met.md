@@ -7,7 +7,7 @@ description: Track expenses, understand your spending, and plan what comes next 
 <section class="section wrap"><div class="section-heading"><p class="eyebrow">One app, a clearer picture</p><h2>Your everyday money,<br>all in one place.</h2><p>Build a record that makes sense to you, then use it to see where your money goes.</p></div><div class="feature-grid"><article><span class="feature-number">01 / RECORD</span><h3>Keep the details together.</h3><p>Record expenses, income, and transfers. Organize transactions with accounts, categories, and labels.</p></article><article><span class="feature-number">02 / UNDERSTAND</span><h3>Find the story in your spending.</h3><p>Explore category breakdowns, monthly trends, and filtered transactions in Insights.</p></article><article><span class="feature-number">03 / PLAN</span><h3>Look a little further ahead.</h3><p>Keep recurring payments visible and plan monthly category budgets when enabled.</p></article></div></section>
 <section class="wrap closing" id="chatgpt">
   <div>
-    <p class="eyebrow">MET in ChatGPT</p>
+    <p class="eyebrow">MET in ChatGPT · Coming soon</p>
     <h2>Ask about your synced records.</h2>
     <p>Find transactions, compare spending, and make updates you approve.</p>
   </div>

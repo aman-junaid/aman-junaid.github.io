@@ -7,7 +7,7 @@ order: 6
 ---
 ## Create a backup
 
-Open **Settings → Data Backup & Restore**. Review the available backup destination and create a backup using the options shown in your installed version.
+Open **Settings → Protect your data → Backup & restore** and tap **Back up now**. Check **Backup location** to see where MET saves the file.
 
 Wait for completion. Check **Backup history** and verify the backup file or destination before relying on it.
 
@@ -25,6 +25,6 @@ After restoration, check your accounts, a few recent transactions, and the relev
 
 ## Google Sheets and backups serve different purposes
 
-[Google Sheets export]({{ '/guides/google-sheets/' | relative_url }}) is useful for working with transaction data in a spreadsheet. Use MET’s backup and restore tools for the app’s backup workflow.
+[Google Sheets export]({{ '/apps/met/guides/google-sheets/' | relative_url }}) is useful for working with transaction data in a spreadsheet. Use a file backup for a copy from a specific date. Use [Cloud sync]({{ '/apps/met/guides/cloud-sync/' | relative_url }}) to keep your records up to date across devices.
 
 > Back up before changing devices, reinstalling MET, or importing spreadsheet changes. Keep the existing copy until you have checked the result.
