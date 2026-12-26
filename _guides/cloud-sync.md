@@ -36,9 +36,9 @@ If MET shows no cloud records, check the Google account and confirm the old devi
 
 For details about what MET stores, see the [privacy policy]({{ '/apps/met/privacy/' | relative_url }}).
 
-## Use synced records in Codex
+## Use synced records in ChatGPT
 
-**MET Expense Tracker** is available now as a Codex plugin. Once your phone has
+**MET Expense Tracker** is available now as a ChatGPT plugin. Once your phone has
 uploaded, you can find transactions, compare spending, review budgets and scheduled
 payments, and make additions or edits you approve. [Connect MET Expense Tracker
-in Codex]({{ '/apps/met/guides/codex/' | relative_url }}).
+in ChatGPT]({{ '/apps/met/guides/chatgpt/' | relative_url }}).

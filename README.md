@@ -101,10 +101,11 @@ all twelve tutorial step/screenshot checks, and mobile/desktop browser review
 including light/dark image and full-size-link switching. No Android source was
 changed. Creating these files does not publish or deploy the website.
 
-## MET Expense Tracker in Codex
+## MET Expense Tracker in ChatGPT
 
-`met-codex.html` is the available-now Codex plugin page at `/apps/met/codex/`.
-`_guides/codex.md` covers installation, Google account connection, sync freshness
-and approved edits. Capability copy follows the current MET Codex tool set;
-connection steps follow the plugin package and backend runtime documentation.
-The separate ChatGPT integration retains its coming-soon status.
+`met-chatgpt.html` is the available-now plugin page at `/apps/met/chatgpt/`.
+`_guides/chatgpt.md` covers installation, Google account connection, sync freshness
+and approved edits. The public plugin name is **MET Expense Tracker**, available
+in ChatGPT including on mobile. Previous Codex announcement URLs redirect to the
+ChatGPT page and guide; redirects are excluded from the guide collection and
+site search.
