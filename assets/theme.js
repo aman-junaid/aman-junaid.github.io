@@ -12,6 +12,9 @@
     document.querySelectorAll('[data-dark-source]').forEach(source => {
       source.media = theme === 'dark' ? 'all' : 'not all';
     });
+    document.querySelectorAll('[data-met-full]').forEach(link => {
+      link.href = theme === 'dark' ? link.dataset.darkHref : link.dataset.lightHref;
+    });
     document.querySelectorAll('.theme-toggle').forEach(button => {
       button.setAttribute('aria-checked', String(theme === 'dark'));
       button.hidden = false;

@@ -30,6 +30,6 @@ Home shows a monthly overview and recent transactions. Open **View all** for the
 - Record purchases while they are still easy to remember.
 - Reuse categories consistently so monthly comparisons stay useful.
 - Review **Insights** to explore spending breakdowns and trends.
-- [Set up a backup]({{ '/guides/backup-and-restore/' | relative_url }}) before you rely on a growing history.
+- [Set up a backup]({{ '/apps/met/guides/backup-and-restore/' | relative_url }}) before you rely on a growing history.
 
-Once the basics feel comfortable, [organize with labels]({{ '/guides/accounts-and-labels/' | relative_url }}) or [try Google Sheets]({{ '/guides/google-sheets/' | relative_url }}).
+Once the basics feel comfortable, [organize with labels]({{ '/apps/met/guides/accounts-and-labels/' | relative_url }}) or [try Google Sheets]({{ '/apps/met/guides/google-sheets/' | relative_url }}).

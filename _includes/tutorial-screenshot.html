@@ -1,0 +1,6 @@
+<figure class="tutorial-screenshot">
+  <a href="{{ '/assets/images/met/light/' | append: include.screen | append: '.webp' | relative_url }}" data-met-full data-light-href="{{ '/assets/images/met/light/' | append: include.screen | append: '.webp' | relative_url }}" data-dark-href="{{ '/assets/images/met/dark/' | append: include.screen | append: '.webp' | relative_url }}" aria-label="{{ 'Open full-size screenshot: ' | append: include.alt | escape }}">
+    {% include met-screenshot.html screen=include.screen alt=include.alt sizes="(max-width: 720px) calc(100vw - 48px), 380px" %}
+  </a>
+  <figcaption>{{ include.caption | escape }} <span>Tap the screenshot to view it full size.</span></figcaption>
+</figure>

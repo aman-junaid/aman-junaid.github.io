@@ -1,6 +1,32 @@
 ---
 title: Guides & tutorials
-description: Simple, practical guides to getting more out of My Expense Tracker.
+description: Step-by-step MET tutorials with current app screenshots, plus setup and integration guides.
 permalink: /apps/met/guides/
 ---
-<section class="wrap section guide-index"><p class="eyebrow">The MET handbook</p><h1>Get to know<br>your everyday companion.</h1><p class="lead">A first entry, a better routine, a little more confidence.<br>Pick a guide and take it one step at a time.</p><div class="guide-grid">{% assign guides = site.guides | sort: 'order' %}{% for guide in guides %}<a class="guide-card" href="{{ guide.url | relative_url }}"><span class="guide-meta">{{ guide.category }} · {{ guide.reading_time }} min read</span><h2>{{ guide.title }}</h2><p>{{ guide.description }}</p><span class="read-guide">Read guide <span aria-hidden="true">↗</span></span></a>{% endfor %}</div><p class="help-note">Something missing? <a href="mailto:amaan.wamiq@gmail.com">Suggest a tutorial →</a></p></section>
+<section class="wrap section guide-index">
+  <p class="eyebrow">The MET handbook</p>
+  <h1>Get to know<br>your everyday companion.</h1>
+  <p class="lead">Record a purchase, check your plan, or review the bigger picture.<br>Follow a tutorial with screenshots from MET for Android.</p>
+  <nav class="tutorial-index-nav" aria-label="Guide collections"><a href="#everyday-tutorials">12 everyday tutorials</a><a href="#setup-guides">Setup &amp; integrations</a></nav>
+  <section id="everyday-tutorials" aria-labelledby="everyday-title">
+    <h2 id="everyday-title">Everyday tutorials</h2>
+    <p>Start with the overview or jump straight to the task you need. Each tutorial includes numbered steps and app screenshots.</p>
+    <div class="guide-grid">
+      {% assign tutorials = site.guides | where: 'series', 'everyday' | sort: 'tutorial_order' %}
+      {% for guide in tutorials %}
+      <a class="guide-card" href="{{ guide.url | relative_url }}"><span class="guide-meta">Tutorial {{ guide.tutorial_order }} · {{ guide.reading_time }} min read</span><h3>{{ guide.title }}</h3><p>{{ guide.description }}</p><span class="read-guide">Follow the steps <span aria-hidden="true">↗</span></span></a>
+      {% endfor %}
+    </div>
+  </section>
+  <section id="setup-guides" aria-labelledby="setup-title">
+    <h2 id="setup-title">Setup &amp; integrations</h2>
+    <p>Get started, protect your records, and connect MET to your other tools.</p>
+    <div class="guide-grid">
+      {% assign guides = site.guides | sort: 'order' %}
+      {% for guide in guides %}{% unless guide.series == 'everyday' %}
+      <a class="guide-card" href="{{ guide.url | relative_url }}"><span class="guide-meta">{{ guide.category }} · {{ guide.reading_time }} min read</span><h3>{{ guide.title }}</h3><p>{{ guide.description }}</p><span class="read-guide">Read guide <span aria-hidden="true">↗</span></span></a>
+      {% endunless %}{% endfor %}
+    </div>
+  </section>
+  <p class="help-note">Something missing? <a href="mailto:amaan.wamiq@gmail.com">Suggest a tutorial →</a></p>
+</section>

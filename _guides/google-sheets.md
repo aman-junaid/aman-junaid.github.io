@@ -17,7 +17,7 @@ Use the sheet for your own charts, filters, and analysis. Keep an untouched copy
 
 ## Before importing changes
 
-1. [Create a backup]({{ '/guides/backup-and-restore/' | relative_url }}) of your current MET data.
+1. [Create a backup]({{ '/apps/met/guides/backup-and-restore/' | relative_url }}) of your current MET data.
 2. Keep a copy of the original spreadsheet.
 3. Preserve MET’s exported column structure and identifiers. Avoid renaming columns or changing formats casually.
 4. Check dates, amounts, accounts, transaction types, and status values.

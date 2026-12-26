@@ -3,5 +3,13 @@ layout: default
 ---
 <div class="wrap guide-layout">
   <aside class="guide-sidebar"><a class="back-link" href="{{ '/apps/met/guides/' | relative_url }}">← All guides</a><p class="eyebrow">The MET handbook</p><nav aria-label="Guides">{% assign guides = site.guides | sort: 'order' %}{% for guide in guides %}<a href="{{ guide.url | relative_url }}"{% if page.url == guide.url %} aria-current="page"{% endif %}>{{ guide.title }}</a>{% endfor %}</nav></aside>
-  <article class="guide-article"><header><span class="eyebrow">{{ page.category }} · {{ page.reading_time }} min read</span><h1>{{ page.title }}</h1><p class="lead">{{ page.description }}</p><p class="version-note">Based on MET’s current app source. Screens and feature availability can vary by installed version.</p></header><div class="prose">{{ content }}</div><div class="article-footer"><a href="{{ '/apps/met/guides/' | relative_url }}">Explore more guides →</a><a href="mailto:amaan.wamiq@gmail.com">Need a hand?</a></div></article>
+  <article class="guide-article"><header><span class="eyebrow">{{ page.category }} · {{ page.reading_time }} min read</span><h1>{{ page.title }}</h1><p class="lead">{{ page.description }}</p><p class="version-note">{% if page.series == "everyday" %}Tutorial {{ page.tutorial_order }} of 12 · Captured in MET 8.1 on 26 December 2026. All financial data shown is fictional. Screens and available features can vary by version and settings.{% else %}Based on MET’s current app source. Screens and feature availability can vary by installed version.{% endif %}</p></header><div class="prose">{{ content }}</div>{% if page.series == "everyday" %}
+    <nav class="tutorial-pagination" aria-label="Tutorial sequence">
+      {% assign tutorials = site.guides | where: 'series', 'everyday' | sort: 'tutorial_order' %}
+      {% for tutorial in tutorials %}{% if tutorial.url == page.url %}
+        {% unless forloop.first %}{% assign previous_index = forloop.index0 | minus: 1 %}{% assign previous = tutorials[previous_index] %}<a rel="prev" href="{{ previous.url | relative_url }}"><span>← Previous tutorial</span>{{ previous.title }}</a>{% endunless %}
+        {% unless forloop.last %}{% assign next_index = forloop.index0 | plus: 1 %}{% assign next = tutorials[next_index] %}<a rel="next" href="{{ next.url | relative_url }}"><span>Next tutorial →</span>{{ next.title }}</a>{% endunless %}
+      {% endif %}{% endfor %}
+    </nav>
+    {% endif %}<div class="article-footer"><a href="{{ '/apps/met/guides/' | relative_url }}">Explore more guides →</a><a href="mailto:amaan.wamiq@gmail.com">Need a hand?</a></div></article>
 </div>
