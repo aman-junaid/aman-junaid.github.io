@@ -35,3 +35,10 @@ Edits and deletions can carry over to other synced devices. If the same record c
 If MET shows no cloud records, check the Google account and confirm the old device finished syncing. If it asks for a fresh cloud copy, save any local records you need before starting a restore.
 
 For details about what MET stores, see the [privacy policy]({{ '/apps/met/privacy/' | relative_url }}).
+
+## Use synced records in Codex
+
+**MET Expense Tracker** is available now as a Codex plugin. Once your phone has
+uploaded, you can find transactions, compare spending, review budgets and scheduled
+payments, and make additions or edits you approve. [Connect MET Expense Tracker
+in Codex]({{ '/apps/met/guides/codex/' | relative_url }}).

@@ -5,9 +5,17 @@ description: Track expenses, understand your spending, and plan what comes next 
 <section class="met-hero wrap"><div><a class="back-link" href="{{ '/apps/' | relative_url }}">← All apps</a><p class="eyebrow"><span class="status-dot"></span> YOUR EVERYDAY MONEY COMPANION</p><h1>Less guesswork.<br>More <em>clarity.</em></h1><p class="hero-description">The coffee. The bills. The bigger picture. Bring expenses, income, and accounts together with My Expense Tracker for Android.</p><div class="hero-actions"><a class="button primary" href="https://play.google.com/store/apps/details?id=com.slayeraj.expensetracker">Get MET on Google Play <span aria-hidden="true">↗</span></a><a class="text-link" href="{{ '/apps/met/guides/' | relative_url }}">Explore the guides</a></div></div>{% include met-screenshot.html screen="home" class="met-hero-screen" loading="eager" sizes="(max-width: 720px) 198px, 270px" alt="MET home overview with monthly totals, budget remaining, upcoming payments and fictional transactions" %}</section>
 <div class="principles wrap"><span>Record the everyday</span><span aria-hidden="true">✳</span><span>Understand the patterns</span><span aria-hidden="true">✳</span><span>Plan what’s next</span></div>
 <section class="section wrap"><div class="section-heading"><p class="eyebrow">One app, a clearer picture</p><h2>Your everyday money,<br>all in one place.</h2><p>Build a record that makes sense to you, then use it to see where your money goes.</p></div><div class="feature-grid"><article><span class="feature-number">01 / RECORD</span><h3>Keep the details together.</h3><p>Record expenses, income, and transfers. Organize transactions with accounts, categories, and labels.</p></article><article><span class="feature-number">02 / UNDERSTAND</span><h3>Find the story in your spending.</h3><p>Explore category breakdowns, monthly trends, and filtered transactions in Insights.</p></article><article><span class="feature-number">03 / PLAN</span><h3>Look a little further ahead.</h3><p>Keep recurring payments visible and plan monthly category budgets when enabled.</p></article></div></section>
+<section class="wrap closing" id="codex">
+  <div>
+    <p class="eyebrow">MET Expense Tracker for Codex · Available now</p>
+    <h2>Your MET records,<br>ready in Codex.</h2>
+    <p>Find synced transactions, compare spending, review upcoming payments, and add or edit records with your approval.</p>
+  </div>
+  <a class="button primary" href="{{ '/apps/met/codex/' | relative_url }}">Explore MET Expense Tracker for Codex</a>
+</section>
 <section class="wrap closing" id="chatgpt">
   <div>
-    <p class="eyebrow">MET in ChatGPT · Coming soon</p>
+    <p class="eyebrow">MET Expense Tracker for ChatGPT · Coming soon</p>
     <h2>Ask about your synced records.</h2>
     <p>Find transactions, compare spending, and make updates you approve.</p>
   </div>

@@ -100,3 +100,11 @@ Validation for this update: Jekyll build, local link and image-reference audit,
 all twelve tutorial step/screenshot checks, and mobile/desktop browser review
 including light/dark image and full-size-link switching. No Android source was
 changed. Creating these files does not publish or deploy the website.
+
+## MET Expense Tracker in Codex
+
+`met-codex.html` is the available-now Codex plugin page at `/apps/met/codex/`.
+`_guides/codex.md` covers installation, Google account connection, sync freshness
+and approved edits. Capability copy follows the current MET Codex tool set;
+connection steps follow the plugin package and backend runtime documentation.
+The separate ChatGPT integration retains its coming-soon status.

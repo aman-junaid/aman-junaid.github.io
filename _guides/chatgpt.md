@@ -7,6 +7,8 @@ order: 8
 ---
 The MET Expense Tracker plugin for ChatGPT is **coming soon**. You can prepare by [setting up Cloud sync]({{ '/apps/met/guides/cloud-sync/' | relative_url }}) in MET for Android and checking that your latest records have uploaded.
 
+**Using Codex?** [MET Expense Tracker is available now in Codex]({{ '/apps/met/guides/codex/' | relative_url }}). Follow that guide to install the plugin and connect your account.
+
 ## Connect when the plugin becomes available
 
 1. Find **MET Expense Tracker** in ChatGPT’s plugin directory and install it if prompted.
