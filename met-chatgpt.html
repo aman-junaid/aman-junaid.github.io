@@ -1,108 +1,164 @@
 ---
 title: MET Expense Tracker for ChatGPT
-description: Explore what you can do with MET in ChatGPT, from finding synced transactions and comparing spending to managing budgets, schedules, and trackers.
+description: Find expenses, compare spending, and check budgets or bills with MET in ChatGPT. Copy an example prompt or connect your MET account.
 permalink: /apps/met/chatgpt/
 capabilities:
-  - title: Find a transaction
-    description: Filter completed transactions by date, amount, type, merchant, account, category, or label. Open a match to see its notes, labels, and recorded line items.
-    prompt: Find my grocery purchases last month and show the note on the latest one.
-  - title: Understand your spending
-    description: Compare two periods or break down spending and income by category, merchant, account, or label. Check totals, counts, averages, smallest and largest matches, or an account balance that includes recorded transfers.
+  - title: Compare spending
+    icon: 📊
+    screen: previous-month
+    alt: Previous month’s spending overview in MET
     prompt: How did my spending last month compare with the month before?
-  - title: Review your money at a glance
-    description: Get period totals for income, expenses, and recorded transfers, plus your top spending categories and accounts. Check when your phone last uploaded and which transaction dates are in the cloud.
-    prompt: Summarize my income and expenses this month, and tell me when MET last synced.
-  - title: Record and correct transactions
-    description: Add or edit expenses, income, and transfers. Include a merchant, category, note, or itemized breakdown, and attach existing labels. Create or rename labels as your records evolve.
-    prompt: Record a ₹120 coffee expense from Cash for today and add my Coffee label.
-  - title: Keep up with scheduled payments
-    description: Review projected payments by date or summarize paid and unpaid occurrences by week, month, or year. Create, edit, pause, or reactivate recurring schedules.
-    prompt: Which scheduled expenses are still unpaid this month?
-  - title: Check and adjust budgets
-    description: See what you’ve allocated, spent, and have left by month and category. Create or edit monthly budget periods, set income and savings targets, and adjust category allocations and rollover settings.
+  - title: Find a purchase
+    icon: 🔎
+    screen: search
+    alt: Search results for grocery purchases in MET
+    prompt: Find my grocery purchases last month and show the note on the latest one.
+  - title: Check a budget
+    icon: 🎯
+    screen: budgets
+    alt: Monthly budget remaining in MET
     prompt: How much is left in my Groceries budget this month?
-  - title: Manage trackers and logs
-    description: View your synced trackers and entries. Create or edit a tracker, set recurring reminders, and add or edit dated log entries with notes.
-    prompt: Create a monthly tracker called Meter Reading and set a reminder for the first of each month.
-  - title: Organize accounts and categories
-    description: Look up the names MET uses for accounts, categories, labels, and merchants. Create or edit accounts and income or expense categories as your setup changes.
+  - title: See what’s due
+    icon: 📅
+    screen: scheduled
+    alt: Upcoming scheduled expenses in MET
+    prompt: Which scheduled expenses are still unpaid this month?
+more_capabilities:
+  - title: Get a monthly overview
+    icon: 💰
+    prompt: Summarize my income and expenses this month, and tell me when MET last synced.
+  - title: Record an expense
+    icon: ✍️
+    prompt: Record a ₹120 coffee expense from Cash today and add my Coffee label.
+  - title: Manage trackers
+    icon: 📝
+    prompt: Create a tracker called Meter Reading and remind me on the first of each month.
+  - title: Organize categories
+    icon: 🗂️
     prompt: Create an expense category called Home Repairs.
 ---
 <link rel="stylesheet" href="{{ '/assets/met-chatgpt.css' | relative_url }}">
 <div class="met-chatgpt">
   <section class="wrap chatgpt-hero" aria-labelledby="chatgpt-title">
     <div>
-      <a class="back-link" href="{{ '/apps/met/' | relative_url }}">MET for Android</a>
-      <p class="eyebrow">MET Expense Tracker for ChatGPT · Available now</p>
-      <h1 id="chatgpt-title">Ask your money <em>better questions.</em></h1>
-      <p class="hero-description">Find that purchase, compare two months, or check what’s due. MET Expense Tracker is now available in ChatGPT, including on your phone. Connect your synced MET records to review your money and make updates you approve.</p>
+      <a class="back-link" href="{{ '/apps/met/' | relative_url }}"><span aria-hidden="true">←</span> MET for Android</a>
+      <p class="eyebrow">MET Expense Tracker for ChatGPT</p>
+      <h1 id="chatgpt-title">Your expenses, <em>one question away.</em></h1>
+      <p class="hero-description">Find a purchase, see what’s due, or check your budget. Just ask ChatGPT about the records you’ve synced from MET.</p>
       <div class="hero-actions">
-        <a class="button primary" href="#capabilities">Explore capabilities</a>
-        <a class="button secondary" href="{{ '/apps/met/guides/chatgpt/' | relative_url }}">Connect MET Expense Tracker</a>
+        <a class="button primary" href="#connect">Connect MET <span aria-hidden="true">↓</span></a>
+        <a class="button secondary" href="#capabilities">Explore prompts</a>
       </div>
     </div>
-    <figure class="chatgpt-example">
-      <div class="chatgpt-example-heading">
-        <img src="{{ '/assets/images/met-icon.png' | relative_url }}?v=tally" alt="" width="42" height="42">
-        <div><strong>MET Expense Tracker</strong><p>Spending comparison</p></div>
+
+    <figure class="chatgpt-demo">
+      <div class="chatgpt-demo-preview">
+        {% include met-screenshot.html screen="insights" class="chatgpt-phone" sizes="(max-width: 440px) 145px, 220px" loading="eager" alt="MET’s December Insights screen, showing ₹39,348 in total expenses" %}
+        <div class="chatgpt-conversation">
+          <blockquote>How much did I spend in December?</blockquote>
+          <div class="chatgpt-reply">
+            <div class="chatgpt-reply-brand">
+              <img src="{{ '/assets/images/met-icon.png' | relative_url }}?v=tally" alt="" width="28" height="28">
+              <strong>MET Expense Tracker</strong>
+            </div>
+            <p class="chatgpt-total">₹39,348</p>
+            <p class="chatgpt-comparison"><span aria-hidden="true">↘</span> 2.1% less than November</p>
+          </div>
+        </div>
       </div>
-      <blockquote>How did my October spending compare with September?</blockquote>
-      <p class="chatgpt-example-result">You spent <strong>₹600 more</strong> in October, a 20% increase.</p>
-      <dl class="chatgpt-example-bars">
-        <div><dt>September</dt><dd>₹3,000</dd><span aria-hidden="true"></span></div>
-        <div><dt>October</dt><dd>₹3,600</dd><span aria-hidden="true"></span></div>
-      </dl>
-      <figcaption>Illustrative conversation with fictional MET data</figcaption>
+      <figcaption>MET for Android and an example chat using sample data.</figcaption>
     </figure>
   </section>
 
   <section class="chatgpt-capabilities" id="capabilities" aria-labelledby="capabilities-title">
     <div class="wrap section">
       <div class="section-heading">
-        <h2 id="capabilities-title">What you can ask MET to do</h2>
-        <p>Start with an example prompt and swap in your own dates, names, or amounts. Editing features depend on the tools available in your connection and the permissions you approve.</p>
+        <h2 id="capabilities-title">What would you like to ask?</h2>
+        <p>Copy a prompt into ChatGPT and make it yours.</p>
       </div>
       <div class="chatgpt-feature-grid">
         {% for feature in page.capabilities %}
         <article class="chatgpt-feature">
-          <h3>{{ feature.title | escape }}</h3>
-          <p>{{ feature.description | escape }}</p>
-          <div class="chatgpt-prompt">
-            <blockquote>{{ feature.prompt | escape }}</blockquote>
-            <button type="button" class="chatgpt-copy" aria-label="Copy prompt: {{ feature.title | escape }}" hidden>Copy prompt</button>
-            <span class="chatgpt-copy-status" role="status"></span>
+          {% include met-screenshot.html screen=feature.screen class="chatgpt-feature-image" sizes="(max-width: 500px) 440px, (max-width: 960px) 420px, 280px" alt=feature.alt %}
+          <div class="chatgpt-feature-body">
+            <h3><span aria-hidden="true">{{ feature.icon }}</span> {{ feature.title | escape }}</h3>
+            <div class="chatgpt-prompt">
+              <blockquote>{{ feature.prompt | escape }}</blockquote>
+              <button type="button" class="chatgpt-copy" aria-label="Copy prompt: {{ feature.title | escape }}" hidden>Copy prompt <span aria-hidden="true">⧉</span></button>
+              <span class="chatgpt-copy-status" role="status"></span>
+            </div>
           </div>
         </article>
         {% endfor %}
       </div>
+      <details class="chatgpt-details chatgpt-more">
+        <summary>More prompts to try</summary>
+        <div class="chatgpt-feature-grid">
+          {% for feature in page.more_capabilities %}
+          <article class="chatgpt-feature">
+            <div class="chatgpt-feature-body">
+              <h3><span aria-hidden="true">{{ feature.icon }}</span> {{ feature.title | escape }}</h3>
+              <div class="chatgpt-prompt">
+                <blockquote>{{ feature.prompt | escape }}</blockquote>
+                <button type="button" class="chatgpt-copy" aria-label="Copy prompt: {{ feature.title | escape }}" hidden>Copy prompt <span aria-hidden="true">⧉</span></button>
+                <span class="chatgpt-copy-status" role="status"></span>
+              </div>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </details>
     </div>
   </section>
 
   <section class="wrap section chatgpt-connect" id="connect" aria-labelledby="connect-title">
     <div class="section-heading">
-      <h2 id="connect-title">Connect your MET account</h2>
-      <p>To use MET Expense Tracker in ChatGPT, you’ll need MET for Android with <a href="{{ '/apps/met/guides/cloud-sync/' | relative_url }}">Cloud sync</a> enabled.</p>
-      <a class="text-link" href="https://play.google.com/store/apps/details?id=com.slayeraj.expensetracker">Get MET for Android</a>
+      <h2 id="connect-title">Get started in 3 steps</h2>
+      <p>You’ll need <a href="https://play.google.com/store/apps/details?id=com.slayeraj.expensetracker">MET for Android</a> and ChatGPT.</p>
     </div>
-    <ol class="chatgpt-steps">
-      <li><strong>Sync your records.</strong> In MET for Android, open <strong>Settings → Connect &amp; import → Cloud sync</strong>, enable sync, and wait for your records to upload.</li>
-      <li><strong>Install and connect MET Expense Tracker.</strong> In ChatGPT, find <strong>MET Expense Tracker</strong> in the plugin directory and install it. Open the connection setup, choose <strong>Connect</strong> or <strong>Authenticate</strong> when shown, and sign in with the same Google account you use for MET.</li>
-      <li><strong>Review the permissions and ask a question.</strong> You can start with read access. To save changes, approve editing access when prompted and confirm the proposed update in chat. Reconnect if MET asks you to review updated permissions.</li>
+    <ol class="chatgpt-steps" role="list">
+      <li>
+        <h3>Sync your records</h3>
+        <p>In MET, open <strong>Settings → Connect &amp; import → Cloud sync</strong>. Enable sync and wait for your records to upload.</p>
+        <a href="{{ '/apps/met/guides/cloud-sync/' | relative_url }}">Cloud sync guide <span aria-hidden="true">↗</span></a>
+      </li>
+      <li>
+        <h3>Connect in ChatGPT</h3>
+        <p>Find <strong>MET Expense Tracker</strong> in the plugin directory. Install it, then connect using the same Google account as MET.</p>
+        <a href="{{ '/apps/met/guides/chatgpt/' | relative_url }}">Full connection guide <span aria-hidden="true">↗</span></a>
+      </li>
+      <li>
+        <h3>Ask your first question</h3>
+        <p>Start with read access and try a prompt. If you want to make changes, approve editing access and review the update in chat.</p>
+        <a href="#capabilities">Browse prompts <span aria-hidden="true">↑</span></a>
+      </li>
     </ol>
   </section>
 
   <section class="chatgpt-access" aria-labelledby="access-title">
     <div class="wrap section chatgpt-access-inner">
-      <h2 id="access-title">What the connection can access</h2>
+      <div class="section-heading">
+        <h2 id="access-title">You’re in control <span aria-hidden="true">🔒</span></h2>
+        <p>Start by reading your synced records. You choose which edits to approve.</p>
+      </div>
       <div>
-        <p>ChatGPT works with the cloud copy of your linked MET account. Recent phone changes appear after sync. The connection excludes raw imported SMS and receipt photos.</p>
-        <p>Edits update your MET cloud records and appear on your phone after sync. Use your bank or payment provider to move money. For record deletion, use the Android app and sync the deletion.</p>
-        <p>You can disconnect MET in ChatGPT. See the account and data deletion page to revoke MET authorization.</p>
+        <details class="chatgpt-details">
+          <summary>What data can ChatGPT access?</summary>
+          <p>ChatGPT uses the cloud copy of your linked MET records and excludes raw imported SMS and receipt photos. Recent phone changes appear after sync.</p>
+        </details>
+        <details class="chatgpt-details">
+          <summary>What can I change?</summary>
+          <p>Depending on your connection and permissions, you can add or edit expenses, income, transfers, budgets, schedules, trackers, logs, accounts, categories, and labels. Approved edits appear on your phone after sync. Delete records in MET for Android and use your bank or payment provider to move money.</p>
+        </details>
+        <details class="chatgpt-details">
+          <summary>How do I disconnect?</summary>
+          <p>Disconnect MET in ChatGPT. Follow the <a href="{{ '/apps/met/account-data-deletion/' | relative_url }}">account and data deletion guide</a> to revoke authorization.</p>
+        </details>
         <nav class="chatgpt-policy-links" aria-label="MET support and policies">
-          <a href="{{ '/apps/met/privacy/' | relative_url }}">Privacy policy</a>
-          <a href="{{ '/apps/met/terms/' | relative_url }}">Terms of Service</a>
+          <a href="{{ '/apps/met/privacy/' | relative_url }}">Privacy</a>
+          <a href="{{ '/apps/met/terms/' | relative_url }}">Terms</a>
           <a href="{{ '/apps/met/account-data-deletion/' | relative_url }}">Account &amp; data deletion</a>
-          <a href="mailto:amaan.wamiq@gmail.com">Contact MET support</a>
+          <a href="mailto:amaan.wamiq@gmail.com">Contact support</a>
         </nav>
       </div>
     </div>
