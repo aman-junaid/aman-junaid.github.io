@@ -2,31 +2,67 @@
 title: Guides & tutorials
 description: Step-by-step MET tutorials with current app screenshots, plus setup and integration guides.
 permalink: /apps/met/guides/
+featured:
+  - title: Add an expense
+    icon: 🧾
+    screen: add-expense
+    alt: The add expense form in MET
+    url: /apps/met/guides/add-an-expense/
+  - title: Find a transaction
+    icon: 🔎
+    screen: search
+    alt: Search results for grocery purchases in MET
+    url: /apps/met/guides/find-a-transaction/
+  - title: Check a budget
+    icon: 🎯
+    screen: budgets
+    alt: Monthly budget overview in MET
+    url: /apps/met/guides/check-category-budget/
 ---
 <section class="wrap section guide-index">
-  <p class="eyebrow">The MET handbook</p>
-  <h1>Get to know<br>your everyday companion.</h1>
-  <p class="lead">Record a purchase, check your plan, or review the bigger picture.<br>Follow a tutorial with screenshots from MET for Android.</p>
-  <nav class="tutorial-index-nav" aria-label="Guide collections"><a href="#everyday-tutorials">12 everyday tutorials</a><a href="#setup-guides">Setup &amp; integrations</a></nav>
+  <h1>MET guides &amp; tutorials</h1>
+  <p class="lead">Pick a task and follow the steps in MET for Android.</p>
+  <nav class="tutorial-index-nav" aria-label="Guide collections">
+    <a class="button secondary" href="#everyday-tutorials">Everyday tutorials</a>
+    <a class="button secondary" href="#setup-guides">Setup &amp; integrations</a>
+  </nav>
+
   <section id="everyday-tutorials" aria-labelledby="everyday-title">
     <h2 id="everyday-title">Everyday tutorials</h2>
-    <p>Start with the overview or jump straight to the task you need. Each tutorial includes numbered steps and app screenshots.</p>
-    <div class="guide-grid">
+    <div class="guide-grid guide-featured">
+      {% for guide in page.featured %}
+        <a class="guide-card guide-preview-card" href="{{ guide.url | relative_url }}">
+          {% include met-screenshot.html screen=guide.screen class="app-feature-screen" sizes="280px" alt=guide.alt %}
+          <h3><span aria-hidden="true">{{ guide.icon }}</span> {{ guide.title | escape }}</h3>
+          <span class="read-guide">Follow the steps <span aria-hidden="true">↗</span></span>
+        </a>
+      {% endfor %}
+    </div>
+    <div class="guide-grid guide-compact">
       {% assign tutorials = site.guides | where: 'series', 'everyday' | sort: 'tutorial_order' %}
+      {% assign featured_urls = page.featured | map: 'url' %}
       {% for guide in tutorials %}
-      <a class="guide-card" href="{{ guide.url | relative_url }}"><span class="guide-meta">Tutorial {{ guide.tutorial_order }} · {{ guide.reading_time }} min read</span><h3>{{ guide.title }}</h3><p>{{ guide.description }}</p><span class="read-guide">Follow the steps <span aria-hidden="true">↗</span></span></a>
+        {% unless featured_urls contains guide.url %}
+          <a class="guide-card" href="{{ guide.url | relative_url }}">
+            <h3>{{ guide.title | escape }}</h3>
+            <span class="guide-meta">{{ guide.reading_time }} min read</span>
+          </a>
+        {% endunless %}
       {% endfor %}
     </div>
   </section>
+
   <section id="setup-guides" aria-labelledby="setup-title">
     <h2 id="setup-title">Setup &amp; integrations</h2>
-    <p>Get started, protect your records, and connect MET to your other tools.</p>
-    <div class="guide-grid">
+    <div class="guide-grid guide-compact">
       {% assign guides = site.guides | sort: 'order' %}
       {% for guide in guides %}{% unless guide.series == 'everyday' %}
-      <a class="guide-card" href="{{ guide.url | relative_url }}"><span class="guide-meta">{{ guide.category }} · {{ guide.reading_time }} min read</span><h3>{{ guide.title }}</h3><p>{{ guide.description }}</p><span class="read-guide">Read guide <span aria-hidden="true">↗</span></span></a>
+        <a class="guide-card" href="{{ guide.url | relative_url }}">
+          <h3>{{ guide.title | escape }}</h3>
+          <span class="guide-meta">{{ guide.category | escape }} · {{ guide.reading_time }} min read</span>
+        </a>
       {% endunless %}{% endfor %}
     </div>
   </section>
-  <p class="help-note">Something missing? <a href="mailto:amaan.wamiq@gmail.com">Suggest a tutorial →</a></p>
+  <p class="help-note">Something missing? <a href="mailto:amaan.wamiq@gmail.com">Suggest a tutorial <span aria-hidden="true">↗</span></a></p>
 </section>

@@ -1,0 +1,23 @@
+<div class="app-grid">
+  {% for app in site.apps %}
+    <a class="app-card app-preview-card" href="{{ app.url | relative_url }}">
+      <div class="app-preview-copy">
+        <img src="{{ app.preview_icon | relative_url }}" alt="" width="44" height="44">
+        {% if include.heading == 'h3' %}
+          <h3>{{ app.preview_title | escape }}</h3>
+        {% else %}
+          <h2>{{ app.preview_title | escape }}</h2>
+        {% endif %}
+        <p>{{ app.preview_description | escape }}</p>
+        <span class="app-card-link">Explore {{ app.preview_title | escape }} <span aria-hidden="true">↗</span></span>
+      </div>
+      <div class="app-preview-visual">
+        {% if app.preview_title == 'MET' %}
+          {% include met-screenshot.html screen="home" sizes="160px" alt="" %}
+        {% else %}
+          {% include notes-screenshot.html screen="home" sizes="160px" alt="" %}
+        {% endif %}
+      </div>
+    </a>
+  {% endfor %}
+</div>

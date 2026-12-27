@@ -1261,3 +1261,162 @@ details p {
   .tutorial-screenshot { padding: 12px; margin-inline: 0; }
   .tutorial-pagination { grid-template-columns: 1fr; }
 }
+
+/* Product previews and task cards */
+.app-grid .app-preview-card {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(85px, 35%);
+  gap: 16px;
+  min-height: 245px;
+  padding: 24px 0 0 24px;
+  overflow: clip;
+  background: radial-gradient(ellipse at 100% 0, var(--accent-soft), transparent 75%), var(--white);
+}
+
+.app-preview-copy {
+  padding-bottom: 24px;
+}
+
+.app-preview-copy img {
+  margin-bottom: 14px;
+  border-radius: 10px;
+}
+
+.app-preview-copy p {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.app-preview-copy .app-card-link {
+  color: var(--accent);
+  font-size: 0.875rem;
+}
+
+.app-preview-visual {
+  position: relative;
+  align-self: stretch;
+}
+
+.app-preview-visual picture {
+  position: absolute;
+  top: 6px;
+  right: 14%;
+  display: block;
+  width: min(100%, 160px);
+  overflow: hidden;
+  border: 4px solid var(--strong-panel);
+  border-radius: 15px;
+  box-shadow: 0 8px 22px #0c1b3825;
+}
+
+.app-preview-visual img {
+  width: 100%;
+}
+
+.app-features {
+  padding-block: clamp(40px, 6vw, 72px);
+}
+
+.app-feature-grid article,
+.guide-index .guide-preview-card {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.app-feature-screen {
+  display: block;
+  height: 150px;
+  overflow: clip;
+  border-bottom: 1px solid var(--line);
+  background: var(--accent-soft);
+}
+
+.app-feature-screen img {
+  width: min(100%, 280px);
+  margin: -18px auto 0;
+}
+
+.app-feature-copy {
+  padding: 16px 18px 20px;
+}
+
+.app-feature-copy h3,
+.guide-index .guide-card h3 {
+  margin: 0 0 7px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+.app-feature-copy p {
+  margin: 0 0 8px;
+  line-height: 1.5;
+}
+
+.app-feature-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.app-feature-copy a,
+.guide-index .guide-preview-card .read-guide {
+  color: var(--accent);
+}
+
+.guide-index .guide-preview-card h3 {
+  margin: 14px 16px 4px;
+}
+
+.guide-index .guide-featured {
+  margin-top: 24px;
+}
+
+.guide-index .guide-preview-card .read-guide {
+  margin: 0 16px 14px;
+  padding: 0;
+}
+
+.guide-index .guide-compact {
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.guide-index .guide-compact .guide-card {
+  min-height: 0;
+  padding: 16px;
+}
+
+.guide-index .guide-compact .guide-meta {
+  margin-bottom: 0;
+  letter-spacing: normal;
+}
+
+.showcase-track:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+}
+
+@media (max-width: 720px) {
+  .app-grid .app-preview-card {
+    min-height: 210px;
+    gap: 12px;
+    padding: 18px 0 0 18px;
+  }
+
+  .app-feature-screen {
+    height: 126px;
+  }
+
+  .app-feature-screen img {
+    width: min(100%, 236px);
+    margin-top: -15px;
+  }
+}

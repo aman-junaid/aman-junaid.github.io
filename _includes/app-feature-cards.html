@@ -1,0 +1,18 @@
+<div class="feature-grid app-feature-grid">
+  {% for feature in page.features %}
+    <article>
+      {% if include.product == 'met' %}
+        {% include met-screenshot.html screen=feature.screen class="app-feature-screen" sizes="280px" alt=feature.alt %}
+      {% else %}
+        {% include notes-screenshot.html screen=feature.screen class="app-feature-screen" sizes="280px" alt=feature.alt %}
+      {% endif %}
+      <div class="app-feature-copy">
+        <h3><span aria-hidden="true">{{ feature.icon }}</span> {{ feature.title | escape }}</h3>
+        <p>{{ feature.description | escape }}</p>
+        {% if feature.guide %}
+          <a href="{{ feature.guide | relative_url }}">{{ feature.action | escape }} <span aria-hidden="true">↗</span></a>
+        {% endif %}
+      </div>
+    </article>
+  {% endfor %}
+</div>
