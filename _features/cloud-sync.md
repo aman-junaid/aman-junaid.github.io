@@ -14,6 +14,8 @@ Sync includes transactions, accounts, categories, labels, budgets, and payment s
 
 Open **Settings → Connect & import → Cloud sync** to check the signed-in account and see whether changes or receipt photos are waiting. **Pause sync** stops automatic syncing on that device and keeps both the local data and the existing cloud copy.
 
+{% include tutorial-screenshot.html screen="cloud-sync" alt="MET Cloud sync status with a demo account, the last accepted batch, pending changes, a queued receipt photo, and Restore from cloud" caption="In this demo state, automatic sync is on and two changes and a receipt photo are waiting to upload." %}
+
 Synced deletions remove records from the active cloud copy and carry over to other synced devices. If you want to keep the records as they are today before a bulk edit or deletion, [save a ZIP backup]({{ '/apps/met/guides/backup-and-restore/' | relative_url }}).
 
 ## Restore on a replacement phone

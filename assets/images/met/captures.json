@@ -8,7 +8,7 @@
     "height": 1600
   },
   "fictionalData": true,
-  "notes": "Unretouched Android screenshots using the existing fictional July–December 2026 records. The product screens show December after the Internet plan payment. Separate tutorial captures show the ledger immediately before and after the grocery purchase.",
+  "notes": "Unretouched Android screenshots using the existing fictional July–December 2026 records. The product screens show December after the Internet plan payment. Separate tutorial captures show the ledger immediately before and after the grocery purchase. Household and Cloud sync screens use separate, isolated fixtures.",
   "baseline": {
     "income": 97500,
     "expenses": 40347,
@@ -441,6 +441,60 @@
           "webpSha256": "bae0138b6b9e5069dc7d37064866d378e22b60aded0d3ef64089cabe96c8391d",
           "webp": "dark/after-payment.webp",
           "webp360": "dark/after-payment-360.webp"
+        }
+      }
+    },
+    {
+      "id": "household",
+      "source": "MET 9.0 emulator fixture with fictional Household records",
+      "themes": {
+        "light": {
+          "sourcePngSha256": "45934e96520fcfbac822a179bf8a8d8148ca76ea0b8832685f5bf7e3b504198a",
+          "webpSha256": "f6daafbf06997618019d3e11790687aa8c0b1d3e902793b629594a8ab20f08f2",
+          "webp": "light/household.webp",
+          "webp360": "light/household-360.webp"
+        },
+        "dark": {
+          "sourcePngSha256": "b0b03542685991158a3307a8f5870c093b577299ed0f745e2ee054cf8f5d2193",
+          "webpSha256": "4c44ec62f439edaa83b1d239aa53c1f1e05ce4420105d11582d0a412ffdba160",
+          "webp": "dark/household.webp",
+          "webp360": "dark/household-360.webp"
+        }
+      }
+    },
+    {
+      "id": "household-expense",
+      "source": "MET 9.0 emulator fixture with fictional Household records",
+      "themes": {
+        "light": {
+          "sourcePngSha256": "958cc0bb1276cfab2bb6e91d4f169f58eae24e72c6a5b63ea6bbd32a865a99ab",
+          "webpSha256": "ddf9291ae8a542b4e019eba8ddc807b91bf39e34c30af3a615e44c6b6a585835",
+          "webp": "light/household-expense.webp",
+          "webp360": "light/household-expense-360.webp"
+        },
+        "dark": {
+          "sourcePngSha256": "dbfb6036bed9ce2a02346c74c15fb7f5ddf2d3243994b4112954e0af07e512a9",
+          "webpSha256": "701e86f9236e51fa097bde81a21b2ed514602243d88f2a1dbf9fd9053a3711d0",
+          "webp": "dark/household-expense.webp",
+          "webp360": "dark/household-expense-360.webp"
+        }
+      }
+    },
+    {
+      "id": "cloud-sync",
+      "source": "MET 9.0 emulator fixture with simulated sync status",
+      "themes": {
+        "light": {
+          "sourcePngSha256": "bccb9b3d2e2f37004805a1da9f16cc68eeff6938bb50cd88f6fdabc7f59e06f9",
+          "webpSha256": "b81fdd43dfb051afa02017b74ff3da671be6db9919c7709dd594b42ae13725b7",
+          "webp": "light/cloud-sync.webp",
+          "webp360": "light/cloud-sync-360.webp"
+        },
+        "dark": {
+          "sourcePngSha256": "866bc3dd14c190ab7578cd95143da5aa0edd3b6d14173f6d56838e2f29d94b32",
+          "webpSha256": "5cf05dbe22d7dccdc419951e4a563ebde05e4b61cd6e3ab7f73aa44c4b42bdda",
+          "webp": "dark/cloud-sync.webp",
+          "webp360": "dark/cloud-sync-360.webp"
         }
       }
     }
