@@ -17,17 +17,17 @@ Tap **Home** in the bottom navigation. Read the month above the large spending a
 
 ## 2. Read spending and budget progress
 
-The large amount is **Spent this month**. In this example, expenses total **₹39,348**. With Budgets enabled and a plan saved, the same card shows **₹11,652 left** of a **₹51,000** budget.
+The large amount is **Spent this month**. In this example, expenses total **₹40,347**. With Budgets enabled and a plan saved, the bar below shows **₹10,653 left** of a **₹51,000** budget.
 
-{% include tutorial-screenshot.html screen="home" alt="Current MET Home showing December spending of 39,348 rupees and 11,652 rupees of budget remaining" caption="Steps 1–2: check the month, spending total and remaining budget together." %}
+{% include tutorial-screenshot.html screen="home" alt="Current MET Home showing December spending of 40,347 rupees and 10,653 rupees of budget remaining" caption="Steps 1–2: check the month, spending total and remaining budget together." %}
 
 ## 3. Open Monthly breakdown
 
-Tap the small **Monthly breakdown** icon at the top right of the summary card. Review **Income**, **Expense** and **Balance**, then tap **OK** to return.
+Tap the small **Monthly breakdown** icon beside the month on the summary card. Review **Income**, **Expense** and **Balance**, then tap **OK** to return.
 
-Here, ₹97,500 income minus ₹39,348 expenses gives a ₹58,152 monthly balance. This is the selected month’s income minus expenses; use Accounts to inspect account balances.
+Here, ₹97,500 income minus ₹40,347 expenses gives a ₹57,153 monthly balance. This is the selected month’s income minus expenses; use Accounts to inspect account balances.
 
-{% include tutorial-screenshot.html screen="monthly-breakdown" alt="Monthly breakdown dialog showing income 97,500, expense 39,348 and balance 58,152 rupees" caption="Step 3: Monthly breakdown explains the selected month’s income and expenses." %}
+{% include tutorial-screenshot.html screen="monthly-breakdown" alt="Monthly breakdown dialog showing income 97,500, expense 40,347 and balance 57,153 rupees" caption="Step 3: Monthly breakdown explains the selected month’s income and expenses." %}
 
 ## 4. Check commitments and recent activity
 

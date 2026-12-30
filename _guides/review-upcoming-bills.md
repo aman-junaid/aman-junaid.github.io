@@ -15,17 +15,17 @@ Have your recurring bills saved under **Scheduled**. To add one, use the **+** a
 
 On **Home**, tap the **payments due** row, or tap **Scheduled** in the bottom navigation and choose **Upcoming**.
 
-{% include tutorial-screenshot.html screen="home" alt="Home with five payments due in the next seven days" caption="Step 1: tap the payments due row to open your upcoming commitments." %}
+{% include tutorial-screenshot.html screen="home" alt="MET Home showing one payment due in the next seven days" caption="Step 1: tap the payments due row to open your upcoming commitments." %}
 
 ## 2. Read the seven-day summary
 
 Check the total at the top and any due-today message. **Upcoming** covers seven local calendar days including today. It does not depend on the historical month selected on Home.
 
-{% include tutorial-screenshot.html screen="scheduled" alt="Upcoming bills showing five payments totaling 23048 rupees and their dates" caption="Steps 1–2: inspect the bills due in the next seven days." %}
+{% include tutorial-screenshot.html screen="scheduled" alt="Scheduled shows a gym membership payment of 1,500 rupees due today" caption="Steps 1–2: inspect the bills due in the next seven days." %}
 
 ## 3. Review each bill’s details
 
-Read its title, amount, due date, payment account and **Unpaid** status. In the sample, the five bills total **₹23,048**, including rent, electricity, Internet, streaming and gym membership.
+Read its title, amount, due date, payment account and **Unpaid** status. In the sample, one gym membership payment of **₹1,500** is due today.
 
 ## 4. Look beyond the next week
 

@@ -25,7 +25,7 @@ On **Home**, read the month’s spending and budget remainder. In the example be
 
 Spending should increase by **₹1,245**, from ₹38,103 to **₹39,348**. With the same budget allocation, the remaining amount falls by ₹1,245, from ₹12,897 to **₹11,652**.
 
-{% include tutorial-screenshot.html screen="home" alt="Home after saving the grocery purchase showing spending 39,348 and remaining budget 11,652 rupees" caption="Step 3: one saved purchase changes spending and the remaining budget together." %}
+{% include tutorial-screenshot.html screen="after-grocery" alt="Home after saving the grocery purchase showing spending 39,348 and remaining budget 11,652 rupees" caption="Step 3: one saved purchase changes spending and the remaining budget together." %}
 
 ## 4. Verify the transaction and category
 

@@ -17,7 +17,7 @@ Tap **Budgets** in the bottom navigation. Use the month arrows to find the month
 
 ## 2. Read the overall remainder
 
-At the top, compare **Budget remaining** with the amount spent and budgeted. The sample has **₹11,652** remaining after **₹39,348** of a **₹51,000** budget has been spent.
+At the top, compare **Budget remaining** with the amount spent and budgeted. The sample has **₹10,653** remaining after **₹40,347** of a **₹51,000** budget has been spent.
 
 ## 3. Find the category
 

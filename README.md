@@ -73,7 +73,7 @@ Verify at 390px and desktop widths: navigation, links, FAQ expansion, readable g
 ## Content notes before launch
 
 - Review guides against the release actually available on Google Play. Current copy was grounded in `APP_SPECIFICATION.md` and app source in the Android workspace; it does not claim every feature is available in every release.
-- MET screenshots are fresh, unretouched captures from MET 8.1 (58), taken on 26 December 2026 on `Medium_Phone_testing`. Fictional demo names and principal amounts are reused, with dates moved to December and sample history rebuilt for July–December. The isolated Android user 10 preserves the owner profile. All prior MET screenshot assets have been replaced or removed; Notes assets are unchanged.
+- MET screenshots are unretouched captures from MET 9.0 (60), taken on 30 December 2026 on `Medium_Phone_testing`. They use the existing fictional July–December demo records in the isolated emulator profile.
 - The support address and external app privacy-policy URL come from the Google Play listing. The privacy-policy URL could not be retrieved during preparation; verify it before launch. This site links to the existing policy rather than inventing a replacement policy.
 - No repository has been created or pushed, no domain has been changed, and no deployment has been performed by creating these files.
 
@@ -89,17 +89,15 @@ full-size links. It delegates responsive images to `met-screenshot.html`; the
 site theme updates both the picture and its full-size link. Native captures are
 720 × 1600, with lossless WebP originals and 360 × 800 responsive versions.
 `assets/images/met/captures.json` records capture details and SHA-256 hashes for
-all 24 screens in both themes. No app UI was retouched.
+all 25 screens in both themes. No app UI was retouched.
 
-The example starts with ₹38,103 in expenses, adds ₹1,245 of groceries through the
-app to reach ₹39,348, then separately records a ₹999 Internet payment. Its baseline
-income is ₹97,500, allocated budget ₹51,000, remaining budget ₹11,652, and upcoming
-bills ₹23,048. Payment-completion screens intentionally show the later state.
+The grocery tutorial shows ₹38,103 in expenses before adding ₹1,245 of groceries
+and ₹39,348 after. The product gallery shows the demo after the later ₹999 Internet
+payment, with ₹40,347 spent and ₹10,653 of the ₹51,000 budget remaining. The
+upcoming screen shows the ₹1,500 gym membership due on the capture date.
 
-Validation for this update: Jekyll build, local link and image-reference audit,
-all twelve tutorial step/screenshot checks, and mobile/desktop browser review
-including light/dark image and full-size-link switching. No Android source was
-changed. Creating these files does not publish or deploy the website.
+The same responsive assets power the product gallery, guides and ChatGPT page.
+Match each screenshot’s example totals and labels when refreshing the imagery.
 
 ## MET Expense Tracker in ChatGPT
 

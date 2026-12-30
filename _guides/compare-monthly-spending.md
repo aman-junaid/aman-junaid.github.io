@@ -15,9 +15,9 @@ Record expenses consistently across the months you want to compare. Label trends
 
 Tap **Insights**, choose **Expense view**, then select the month you want to review. Read **Total expenses** and the comparison with the previous month.
 
-In the example, December expenses are **₹39,348**, about **2.1% lower** than November. A comparison describes your recorded history; missing entries can change it.
+In the example, December expenses are **₹40,347**, about **0.4% higher** than November. A comparison describes your recorded history; missing entries can change it.
 
-{% include tutorial-screenshot.html screen="insights" alt="December Insights showing 39348 rupees of expenses and a comparison with November" caption="Step 1: read the selected month’s total and previous-month comparison." %}
+{% include tutorial-screenshot.html screen="insights" alt="December Insights showing 40,347 rupees of expenses and a comparison with November" caption="Step 1: read the selected month’s total and previous-month comparison." %}
 
 ## 2. Open the previous month
 

@@ -23,7 +23,7 @@ Tap **Mark paid** on that bill’s row. The payment sheet offers three actions:
 - **Link existing transaction** connects a payment you already recorded, including an approved SMS import. Select the right transaction and confirm the link.
 - **Mark paid only** updates the payment status without creating an expense. It will not add the spending record used in ordinary expense totals.
 
-{% include tutorial-screenshot.html screen="payment-options" alt="Internet plan payment sheet with Create expense, Link existing transaction and Mark paid only" caption="Step 2: choose whether to create, link or only update the payment status." %}
+{% include tutorial-screenshot.html screen="payment-options" alt="Gym membership payment sheet with Create expense, Link existing transaction and Mark paid only" caption="Step 2: the gym membership shows the three actions available for an unpaid bill." %}
 
 ## 3. Create the expense once
 

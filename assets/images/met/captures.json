@@ -1,38 +1,55 @@
 {
-  "captured": "2026-12-26",
-  "appVersion": "8.1 (58)",
+  "captured": "2026-12-30",
+  "appVersion": "9.0 (60)",
   "emulator": "Medium_Phone_testing",
-  "profile": "MET Website (isolated user 10)",
+  "profile": "MET demo (isolated Android user 10; temporary copy for the grocery tutorial)",
   "dimensions": {
     "width": 720,
     "height": 1600
   },
   "fictionalData": true,
-  "notes": "Fresh, unretouched Android screenshots. Demo amounts and names reused; transaction and bill dates moved to the current month. Historical sample records rebuilt for July\u2013December. Each theme starts with 131 transactions, adds the 1245-rupee grocery expense through the app (132), then creates the 999-rupee Internet bill expense (133).",
+  "notes": "Unretouched Android screenshots using the existing fictional July–December 2026 records. The product screens show December after the Internet plan payment. Separate tutorial captures show the ledger immediately before and after the grocery purchase.",
   "baseline": {
     "income": 97500,
-    "expenses": 39348,
+    "expenses": 40347,
     "budget": 51000,
-    "budgetRemaining": 11652,
+    "budgetRemaining": 10653,
     "groceries": 8920,
     "groceriesBudget": 12000,
-    "upcoming": 23048
+    "upcoming": 1500
   },
   "screens": [
     {
       "id": "before-expense",
       "themes": {
         "light": {
-          "sourcePngSha256": "d6faa301ff794b4a5a49a5c3e2edbbbad8fd7b65d28fb458b902c4e4750bf01f",
-          "webpSha256": "99ead2e6c78b3968ec431dcfb062bd500511c5237c8f7b9737488bb273c4f4cf",
+          "sourcePngSha256": "20a59e9a7178fe95372126e009d293f354227ea919c5e2a42f1a5f7580482396",
+          "webpSha256": "0207613c109e6dd58af8962bd90fb158570d267cb120907b354899be1bc1290e",
           "webp": "light/before-expense.webp",
           "webp360": "light/before-expense-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "ad398686c0ad6b525abe4fbe06487f24d969a1534d998035b78f8100b34fed9e",
-          "webpSha256": "96648a95bf1b71cfbc6dcf6e7e4efcce5010ff271bdf2e93d58af46c9b3ffd4d",
+          "sourcePngSha256": "521b629b559120574b53901f3054203e5b901b6f1a747df413ea1d0b0b66d60a",
+          "webpSha256": "53b14a8f1bf129a613ddfd292ddeae719b0d8dae3a8acbf0f880a16b1d9bf7b0",
           "webp": "dark/before-expense.webp",
           "webp360": "dark/before-expense-360.webp"
+        }
+      }
+    },
+    {
+      "id": "after-grocery",
+      "themes": {
+        "light": {
+          "sourcePngSha256": "99f52c662d978114852bbce492de93b10116b0db30a27185499aff7facda07dd",
+          "webpSha256": "3fe8f7b1359bad9d7ec0a882e55961f5144616841e0eaacdd224040f68645beb",
+          "webp": "light/after-grocery.webp",
+          "webp360": "light/after-grocery-360.webp"
+        },
+        "dark": {
+          "sourcePngSha256": "7f7774f84691206ee3b5c77e83bdc09d56b6695a1e8003bdc0d6ec048dcf488d",
+          "webpSha256": "5186e5af6257a03d08f5fcfc92a5174f05dcd5f5f6ec88edb128e77cd0360bff",
+          "webp": "dark/after-grocery.webp",
+          "webp360": "dark/after-grocery-360.webp"
         }
       }
     },
@@ -40,14 +57,14 @@
       "id": "category-picker",
       "themes": {
         "light": {
-          "sourcePngSha256": "3cd166753563a05ad43768f7652413b77aa191ebf54cf5a39d54e74135042045",
-          "webpSha256": "ab3765db1b09ccaa78c134ec3b8f765626794a8fb3d45ecd57a2a51694f3040b",
+          "sourcePngSha256": "078391d9906167c072f63f9e0daf79a3ca34a5344db9a8f1febca9c8c1afb416",
+          "webpSha256": "024a0fd6ed07f85601213ef1a29e531c56465a83c0a3c54657bf597bb0b7ccb8",
           "webp": "light/category-picker.webp",
           "webp360": "light/category-picker-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "1a20215509e680c379121ea832550985f4b39b09b986759313e69b2459d7c227",
-          "webpSha256": "bbf828dba68ab7b5bdf6df961459fd13d2a1748cad1bffe0ef246e6a85a777e5",
+          "sourcePngSha256": "4310fd18f2ee2ed238e9d0addb37a4f20908e58be5b9eddcdc3487a837049b34",
+          "webpSha256": "5fa2ab3efff75eae547cff4d1edc97a2057d81173101d66f1144ca10bf7a877f",
           "webp": "dark/category-picker.webp",
           "webp360": "dark/category-picker-360.webp"
         }
@@ -57,14 +74,14 @@
       "id": "account-picker",
       "themes": {
         "light": {
-          "sourcePngSha256": "e6e4571efdfdb026cc71e071a9b4012cab2b3351a63de00d57bd18366bca7de4",
-          "webpSha256": "3493e96d4933a927374aac8de0f3649b58facca99bb2f0633c8fd12b05a9e950",
+          "sourcePngSha256": "b3dd438a6e662df095c6fb1f313780998fb51e408f4b678998b4baae9b3e4eac",
+          "webpSha256": "cd767ec89d322b32e7baa22c05a7c2c1b1049a0f847d1e68a7a533d75324b858",
           "webp": "light/account-picker.webp",
           "webp360": "light/account-picker-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "9893b5e638f420da46fb501f9da5b9fa508f6c934625d15e2af975b27dd35985",
-          "webpSha256": "4ffadf8633a75a8c6c9438f91d3f44c3ed1c1a2adf31fe608160a9bd5619a393",
+          "sourcePngSha256": "c81868e4165c1bd594b0171b79ec5f26132745892e58e436c0d763ab533f8e02",
+          "webpSha256": "a5a3c13fd25a9487041d74794e5dcbc1d50708231876ba953fa0cfa07092c52f",
           "webp": "dark/account-picker.webp",
           "webp360": "dark/account-picker-360.webp"
         }
@@ -74,14 +91,14 @@
       "id": "label-picker",
       "themes": {
         "light": {
-          "sourcePngSha256": "f8bcd26b4657a16ed208a7b1acfc8a37eb367cfc14fd49a59f0c33269f037c23",
-          "webpSha256": "91ebbbf19f3015a91cf6d764893e539b29826c2cec6731c1f52064487f70d405",
+          "sourcePngSha256": "671d5723c18cf101aea2790667e75bbffd968d5b9cbf44af96e779f63dea9ccb",
+          "webpSha256": "3d5dd002855cf46530ddb0e3c751f77b90a0260541938d4a07a9473d924b84a7",
           "webp": "light/label-picker.webp",
           "webp360": "light/label-picker-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "8d7f0602c2be0fc32c26c3d51e0a81c2585173a77d839bdbb52b75cbba429dfc",
-          "webpSha256": "b7875315a8195822b3ce55010e139bb521728624dc5c0fc052c67f7c606ba252",
+          "sourcePngSha256": "86de91c20bb3ca8761f03bf17447597f06a46cc257523c7f3b259ba526690c66",
+          "webpSha256": "09906a7de90e795c42ec7840621ac314fd2c4df25706383c265d87ed00eb0c34",
           "webp": "dark/label-picker.webp",
           "webp360": "dark/label-picker-360.webp"
         }
@@ -91,14 +108,14 @@
       "id": "add-expense",
       "themes": {
         "light": {
-          "sourcePngSha256": "700a1b3e4e36ca1a71735012698d7808c520826f743b778bd4820ba2d39ef782",
-          "webpSha256": "f41ba903b8048b151bb751e7f705f816d805cf5218c55cdacbc9d29151ed4f07",
+          "sourcePngSha256": "9fb3156b4e86e34e8d12d81e956129987969c7c57c9a6baf84b2f306daa69083",
+          "webpSha256": "c425034c16be9f4948faed042d0854c43fdf0175fa77c3b4a0baf38c97762a27",
           "webp": "light/add-expense.webp",
           "webp360": "light/add-expense-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "9d1d533e1edd9fc5e7c54e5bf1340eeb529c3c4e61dbcb48f6a1927fd4884922",
-          "webpSha256": "6d049f90a4bbf46c59590288deda811d6f38dec4b144767c403daef97e68a93a",
+          "sourcePngSha256": "e53f3402a1254a00f8651595c8d58c9edfe5926ffbe873707c4944effe6c45fc",
+          "webpSha256": "dd3e1d97d0d9733ed8700a8de1cab23affc4a505dfb9e1e0d90cb0327ecf030d",
           "webp": "dark/add-expense.webp",
           "webp360": "dark/add-expense-360.webp"
         }
@@ -108,14 +125,14 @@
       "id": "home",
       "themes": {
         "light": {
-          "sourcePngSha256": "82d9be396481d154c0a2c43166b4fab2de0252ad603b61d5647348df2f1753b7",
-          "webpSha256": "139ff792229bada23a17f6e8a4d6dd208c014b0e6b0ca7b9c312fd67e7b82515",
+          "sourcePngSha256": "bcab193986a563187dc497ce96ab34757c204e84ae8e709a65a73197d0c84b20",
+          "webpSha256": "979b8d01f990511ac59d508ae5509e4f9d332177900a234609a7b908818e2011",
           "webp": "light/home.webp",
           "webp360": "light/home-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "3d340f87d7ab4d80361118d1a1b4171817aca691c95d01f4fb0252d84e5b20bc",
-          "webpSha256": "432ee02e2510569add3849ddc673c64269b4d0e218bf1a678be37571c38abc12",
+          "sourcePngSha256": "c42f0ca429cd2adf47f24f167c0af005fa72016345236c8bd6c7fe49bd5ab025",
+          "webpSha256": "bae0138b6b9e5069dc7d37064866d378e22b60aded0d3ef64089cabe96c8391d",
           "webp": "dark/home.webp",
           "webp360": "dark/home-360.webp"
         }
@@ -125,14 +142,14 @@
       "id": "monthly-breakdown",
       "themes": {
         "light": {
-          "sourcePngSha256": "f5c9b9c43b896e1d965352ca9e3b4698ac27faaa6c3bf051f780c8fe84fdaf67",
-          "webpSha256": "ce405bb8f6f4d07e35ff526f138d631b38be35cf314059e0f7bf21b9b04239d3",
+          "sourcePngSha256": "bb6d46467b9c99a07e44646cdfad3282af7d0c157c7830dcbd1db9b3394ed2ea",
+          "webpSha256": "d045ae9799bbc836085a7472764dd36a8274d8ef2622bf6566b7458a4df8d2fe",
           "webp": "light/monthly-breakdown.webp",
           "webp360": "light/monthly-breakdown-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "4fa4f969be3d0cc0a708ce20eb6a7d51040b703601941ddde2aebf4c2f7ae081",
-          "webpSha256": "c96e2cddd661b3e84948f6bd857d28caff42f9e8c327de29266e1cdc9d9eca29",
+          "sourcePngSha256": "2a4786a1c576a17f0c0bbff4c5b2af7e1d22ae7f7d5a8fb9ef6ed23ff0f67c43",
+          "webpSha256": "e599d12e780760eaf26825b7e1875634790ef2d8522be67d10b54fddf90251ae",
           "webp": "dark/monthly-breakdown.webp",
           "webp360": "dark/monthly-breakdown-360.webp"
         }
@@ -142,14 +159,14 @@
       "id": "transaction-editor",
       "themes": {
         "light": {
-          "sourcePngSha256": "1d31f3ac23d4bb262260e3dab4328e024cb31ab01e8a0923310d7f80410f6413",
-          "webpSha256": "f285f463cb8669d773198fdde804ea8c66bcea7fb516aa18199c8d1ce1be45e8",
+          "sourcePngSha256": "e24fc7727f09502c44fa423789860fccd6beb6f2da7ae8c05265afdcbb16649d",
+          "webpSha256": "c9a6e110ce8a1c5203244ee5f8efda5b7caee2b1ac9a5ed3038d8ed3a816cb2b",
           "webp": "light/transaction-editor.webp",
           "webp360": "light/transaction-editor-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "665654183664d9d551420f604426937d443e4a8ac245fb1a77d82839ee289e0b",
-          "webpSha256": "67e13146ebf37801e4fedc8c14222443dd0b3e465a105d7977acd9114b7ba0dd",
+          "sourcePngSha256": "cf04843b264fccccaad983dd67e1ac718a669f04cc657db0decf2b84a51ab62c",
+          "webpSha256": "f40dde442a34032f233dc36b6316dbf8ecb7bbeac7934405003d2d7a91e64315",
           "webp": "dark/transaction-editor.webp",
           "webp360": "dark/transaction-editor-360.webp"
         }
@@ -159,14 +176,14 @@
       "id": "transactions",
       "themes": {
         "light": {
-          "sourcePngSha256": "ff479cb8f24891bb635f954114dbea9140ef7cfd5c301348af403a0ff1086017",
-          "webpSha256": "6bbdf3feee7c3a2c5daf92637b4c1f937687eb5dfd9389b8e423cd1cb723e8a8",
+          "sourcePngSha256": "0bc92b5b21b193e1e05f63e7aa62abcc46856c152e701650e8ee25a730dda87b",
+          "webpSha256": "96dbc5f1f6f55173a6e4f47307131480ad791f0cc75059153c587aad64d407b3",
           "webp": "light/transactions.webp",
           "webp360": "light/transactions-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "d978cba6d0a3a03ddee9d0dc07db07abced0d2c64633cfd176984b59cdc8b811",
-          "webpSha256": "3dec228aa1ec7d8c162a2dfc83340ffaefbf30e6b4b507409536b49ece9e0cc4",
+          "sourcePngSha256": "07bbee0337fdc27aebfccc434df25d32a5688149f22822d81c2480826ff4db00",
+          "webpSha256": "aa84d53b0c52257fc048798d5d445fb62a85d45b50cea72065d26e752082a19a",
           "webp": "dark/transactions.webp",
           "webp360": "dark/transactions-360.webp"
         }
@@ -176,14 +193,14 @@
       "id": "search",
       "themes": {
         "light": {
-          "sourcePngSha256": "198642e90215ec3e39af51c4f2c525f3ab2233ffeae0a3b144abc8580ee8a482",
-          "webpSha256": "0ad4f7c674b181540ecc7809eff3d4326451f32d738f64081db32f346c239006",
+          "sourcePngSha256": "f9a3583b8a06e16f71c92a492d10efa9292cdc5600456b61ae71e72515cea45a",
+          "webpSha256": "460bc2117f6c7e9ddec556d3ce46385e4a418e36a1c39236a7f766df0a6f28e6",
           "webp": "light/search.webp",
           "webp360": "light/search-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "751fdd7e9ca635a38bd3d1247db0ea0cc17d1fb1e78798ea1f3df46d5a2d3544",
-          "webpSha256": "0625e6e7ecf120299cf6cfe76c8669227b3b1f67a943b197b5d0af29972400c8",
+          "sourcePngSha256": "380b0bc5690eb723dc42b63c2812556efcd2f9a53b512e505a23332dbc292c28",
+          "webpSha256": "66b72b7416beaa6fbc36e35deb74fd11f1568f45e119bf9771ac1c8fe09258ad",
           "webp": "dark/search.webp",
           "webp360": "dark/search-360.webp"
         }
@@ -193,14 +210,14 @@
       "id": "search-filters",
       "themes": {
         "light": {
-          "sourcePngSha256": "1f4015ffea30dba74c4561008d4cbeabab0d8bc02fb9f7f04147223dc32d2046",
-          "webpSha256": "4f9f441a5aef6cfb7101ca1659fa1f9442b0c6983b25048661dfa283486d786b",
+          "sourcePngSha256": "87feb94aacbfa0f198b82472bf7bc627ff5bf3b9da036095c7a375340c4dc3b4",
+          "webpSha256": "69ac239ff07e2873cc39a3fe7a08540d7fb6940f0b9920739fb6f44a29a0679a",
           "webp": "light/search-filters.webp",
           "webp360": "light/search-filters-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "a80a9a8f32e14e947d8820d36738f303f86686e0cf8e13df3657f8664f202c1c",
-          "webpSha256": "b7c25cd403a882bdf4ab89a62d9911afb52ae084116685690a3c13ca67c76dc6",
+          "sourcePngSha256": "b4982691441c270f1f5dbc1846a1bc4008723133e018624a5a180d2fd2a6db0a",
+          "webpSha256": "f3a4c1c55053e924a1ec8f0f3a0019798d09509d4e2185d7eb2250742fe649bb",
           "webp": "dark/search-filters.webp",
           "webp360": "dark/search-filters-360.webp"
         }
@@ -210,14 +227,14 @@
       "id": "accounts",
       "themes": {
         "light": {
-          "sourcePngSha256": "2f83389704792ffea48556355a1f62727342534ffede5207e6c56ffbcfe58c04",
-          "webpSha256": "f34b9e29d989791290e220cd6a9c7778a801e39ad8d29c1c00ca3fee1039bb78",
+          "sourcePngSha256": "50083fc48d3cf3b1dd6243b3181f5cc9452063b95be7b0809f5b9b1f7cb302b3",
+          "webpSha256": "15ece4f9d5102f25d88056b19655bfa19e2f5a05d4aebb38aa2df82f3589d079",
           "webp": "light/accounts.webp",
           "webp360": "light/accounts-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "28c28b5bf468a7640762c5f277bc4d71948618d3ce8e2af73a482d1a4df3e763",
-          "webpSha256": "e38ea482aabd848869321950fba6a816157b0b3b8aed4a734673bd26b07f643d",
+          "sourcePngSha256": "88cbecb52b99e3f8c81955a39f6dfbd71fa8df633f0d54ad8b192fbed79e9852",
+          "webpSha256": "1a8076271db07d8a876f4c8c39757b535b990f05ebbd6a119b8df908b63a459c",
           "webp": "dark/accounts.webp",
           "webp360": "dark/accounts-360.webp"
         }
@@ -227,14 +244,14 @@
       "id": "account-detail",
       "themes": {
         "light": {
-          "sourcePngSha256": "8fc64b85858f93f3d0971d89a88dc28c0ef79b9d07e484f9de33292da9d14ada",
-          "webpSha256": "0d67c5610e7472374dff867affbae4c1c53633b52e45b713528fbb5c6175c982",
+          "sourcePngSha256": "03ddaebac39b7bc4a44f3732359e5a6886fa4a2ed36fb15aaf7e17c69e2db4a2",
+          "webpSha256": "a52eced93bd2df6edea2658e1c211e0663b5f42fb81fe7089d3a0fd4deeacd7c",
           "webp": "light/account-detail.webp",
           "webp360": "light/account-detail-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "11f60c86f571f136d2739bd87c8dde8cd684d9f03077319fef818cd2587bc4da",
-          "webpSha256": "3f2caad4891635c917e404bf634e68247079112a7de7ac2ebe54347e47908641",
+          "sourcePngSha256": "1ff5cce83086afa59e36d1e81b6850d61e24e8d98ea554976c9ecfa2e218a292",
+          "webpSha256": "1281d3a9a91ae794a1ba5eba4c083482eeb8f349d22eb66557e98c1dd2ba7cb3",
           "webp": "dark/account-detail.webp",
           "webp360": "dark/account-detail-360.webp"
         }
@@ -244,14 +261,14 @@
       "id": "insights",
       "themes": {
         "light": {
-          "sourcePngSha256": "092fcb7d21bdf1e680a899e6c50a6ca5bb0c29906affb323799a6fe6d2074b6f",
-          "webpSha256": "810c69ecbbfc44f746d028c82f575757a7a67ce15dcc7c1618065b99dd69d2b6",
+          "sourcePngSha256": "ffab10f3d3af2f55c2d78e664309dec4bced40f072fa94433b9450b8511bf774",
+          "webpSha256": "3f1cf9b690ffa36ceb9b78be5a4a7631695d66f5b588fe0c92e5975ee9f34f9d",
           "webp": "light/insights.webp",
           "webp360": "light/insights-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "a6a9ec07690ea174bfd57b9bb96a9c0ed05f781cca16edc1152d4dadaa305dce",
-          "webpSha256": "22fe67a7764b1f39bb17a71d397689f3945db345e635657275f61cfc03f23115",
+          "sourcePngSha256": "2366a57fdfbead9cc60f53d75a88cc665482eaea3c4dad36a8baa286d2ed9902",
+          "webpSha256": "58669d3097fcdee364945d1afc16ca0f5cd5c26197e0c3f989103a29b6215cac",
           "webp": "dark/insights.webp",
           "webp360": "dark/insights-360.webp"
         }
@@ -261,14 +278,14 @@
       "id": "previous-month",
       "themes": {
         "light": {
-          "sourcePngSha256": "823b2ae34bf5b788855dad89d285e5a1971a29cb535a21ee3f7bed2504225c02",
-          "webpSha256": "a75e0316b6a9d3c4941380955bc286cbda11a099dd5cbca339cc31292f421cc9",
+          "sourcePngSha256": "9f2424763656ed9591d1693e197214d19cf4bd511e4be0b482a899ab18b8bd00",
+          "webpSha256": "2dff72663883f436d0ab58579ab79f520f108e1968a2bdc273fbcb75e015073a",
           "webp": "light/previous-month.webp",
           "webp360": "light/previous-month-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "0f9bd913eecce39e5937686cab1df36d39469402656b53a276f2af8b1e08e6c9",
-          "webpSha256": "67deb72e31c63b06e4c2e83c865a89188fe84b28b44a662486b202845f295da1",
+          "sourcePngSha256": "4c0a26d64ee42e26494d93016b6ce27a63837bb4e9d08832b7fa62c3613f8539",
+          "webpSha256": "9b527f5ad8a4f5b5307fb8e6deb670942bd11a750111101d5e59302886e2de46",
           "webp": "dark/previous-month.webp",
           "webp360": "dark/previous-month-360.webp"
         }
@@ -278,14 +295,14 @@
       "id": "spending-trends",
       "themes": {
         "light": {
-          "sourcePngSha256": "38eaf549837a50aff40d91565bf5055f28e7f2c13e0fae3d52186241a709abfe",
-          "webpSha256": "04b17b68c442ba7cb2c1da84bc68c72b2aefaec56028a6bb3e7f8c3b5425d440",
+          "sourcePngSha256": "e59586186f331c0a3c225dbcbdfa37eda1209de17c1bc5b6e1d4bd5862de2366",
+          "webpSha256": "7cd4535ff1ce51ca7b74039ba20651640101353acfba822732fe1cfe28dd4c1c",
           "webp": "light/spending-trends.webp",
           "webp360": "light/spending-trends-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "5064ed9f74089c1f19f155fcf45baa2c3c00b9463879182d0765c373b828a083",
-          "webpSha256": "6329bceec0e16869e515fd156dbce8cf1c16532283d7d7b06fce1ab4aeb36de2",
+          "sourcePngSha256": "06787bafa5cf86e5e42a4a1034e111dcedec24b7413d91cc1349145d5ee78a3a",
+          "webpSha256": "a8030b9f6f2b3a20d64e4bfaf9618576070fd711508b25a93d53499ae35035f8",
           "webp": "dark/spending-trends.webp",
           "webp360": "dark/spending-trends-360.webp"
         }
@@ -295,14 +312,14 @@
       "id": "exact-monthly-amounts",
       "themes": {
         "light": {
-          "sourcePngSha256": "7ad4b46ab3beb44f9d541705aa82c5890107b49c448d86ef5dfa3b32981bff10",
-          "webpSha256": "a6c8b96bdf2af938abb524b027d615187efde41618db28dd4dc889e65bc8fd10",
+          "sourcePngSha256": "de3c8dceee455e5ca9852f8eff65a46e6e5163480ac6632868c3755c2e83aae1",
+          "webpSha256": "11e74babc76ade88f5e0404a50a3c22cc8a0107869bcd93a85483551f902a4e9",
           "webp": "light/exact-monthly-amounts.webp",
           "webp360": "light/exact-monthly-amounts-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "51180029e96d95c52e93d8d74905086179b85e1d572db0a839bf975cc50daab8",
-          "webpSha256": "51e91722f44f147c0a0414cf1bf2b41b73e230089f0ec4e669602d3af98f05d9",
+          "sourcePngSha256": "1053e8538a33b0d425ac1e9a22e8fcde51bd2cefa819f49f6e3d04e0e31b4c23",
+          "webpSha256": "3fa4606fe6f210f4210d4bba7d562c1a776bc8e01cb9797e552c4ac8d68c2ca3",
           "webp": "dark/exact-monthly-amounts.webp",
           "webp360": "dark/exact-monthly-amounts-360.webp"
         }
@@ -312,14 +329,14 @@
       "id": "budgets",
       "themes": {
         "light": {
-          "sourcePngSha256": "d9790391f74bb6b0c0f9886a462ad3a203824ed049c3928f85d451d01b78ed4e",
-          "webpSha256": "418b60d5628059bf29cf9edffee635ba45aa4a2455b3e50915e9f875dd3209bf",
+          "sourcePngSha256": "b2277864f5661e753feb877de346280577aca3df3aece591b7aeb97fe116b6b7",
+          "webpSha256": "573718197cde1b38f4d2651e61c41b41a7120e5b126540d403d99f74523541db",
           "webp": "light/budgets.webp",
           "webp360": "light/budgets-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "eaee3f36845b34f67f5b6e35877fda69ca222eae128bfd4c86977a767feaebfa",
-          "webpSha256": "4a09a98250a37af1d15b91fb370b84c5331b3faa5ef5d7726de9024318f81ef6",
+          "sourcePngSha256": "87ead52581731fadc5e4ee18af4e7015300ffb064911e79e1dc46ca5cd44a39a",
+          "webpSha256": "e07223e18f30f259fc9cf8bb88d5bd153635ef32d77ba82c9f2b8dc79a28661f",
           "webp": "dark/budgets.webp",
           "webp360": "dark/budgets-360.webp"
         }
@@ -329,14 +346,14 @@
       "id": "budget-transactions",
       "themes": {
         "light": {
-          "sourcePngSha256": "20a692aa035d009b54bb9a12c9f3738bcc86e9e0c2b37beba2c02ec8f7a85fdc",
-          "webpSha256": "d805f0fc252f01e5eb21c60d92c2d7db0e7b3a99304d2cb0f44346e4c1849e1c",
+          "sourcePngSha256": "c9b5813591707f451243d3caeb321a5067f303a445fe4669b013dceeede70c78",
+          "webpSha256": "93eb35531bca1ba4904f762a135bb052b5f145b06a13b40a9ad1951d5ed99d00",
           "webp": "light/budget-transactions.webp",
           "webp360": "light/budget-transactions-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "8f6497db3f061f12cf1e3712283fba01cb3aa16544ed30684b0f8c7f6fc5db0c",
-          "webpSha256": "91724298750ee6f22a23801955f30d92297f21a698c96ff232c29b05daf0d470",
+          "sourcePngSha256": "5244b34961f3e00b1141f89ed385d0b9142a88340d088b8383afe334b13f08ce",
+          "webpSha256": "3eecd5395659b1b8ac598b59f9e2befd5ddabe8d1cc8fc3d19cf117f0303a51a",
           "webp": "dark/budget-transactions.webp",
           "webp360": "dark/budget-transactions-360.webp"
         }
@@ -346,14 +363,14 @@
       "id": "scheduled",
       "themes": {
         "light": {
-          "sourcePngSha256": "f4dd9be0ddfa2efba15fb3812c1606375580b52f4ca4206371ccc96e09f8e504",
-          "webpSha256": "03c666e2b9cb1de54e46baa3780ad498490fddd3d077520bc660d0e1944c2cf3",
+          "sourcePngSha256": "2404c277be7607daf65f6f07fe29882b6516cec094ea31dfccec8dd399a0bc2e",
+          "webpSha256": "4b13ac3607cae560a8ca834e92e7172a835ab77810f21d78d172ba9672e24c15",
           "webp": "light/scheduled.webp",
           "webp360": "light/scheduled-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "051ab7400c309b5c46501670d7ab881e5379509e383961d107a01bb36aee94b5",
-          "webpSha256": "bb71cb2f5a6b1404146a76f06168351f95f62fdf2df0d90f5a2a18ce1b0b9172",
+          "sourcePngSha256": "f8d0872521d9f4737d72a9c6af7a0ee63941d58fe8644f3e89cfc7e8b77f3a88",
+          "webpSha256": "b1c55113195ba594d3faebc710553758bc05df72a248b39953fd999fbb6256af",
           "webp": "dark/scheduled.webp",
           "webp360": "dark/scheduled-360.webp"
         }
@@ -363,14 +380,14 @@
       "id": "payment-options",
       "themes": {
         "light": {
-          "sourcePngSha256": "f1d06257d8819e342cf30f843e757bee1d4372569189d87a70984fcbf020566b",
-          "webpSha256": "c584ad0fb4cc930721e11887c3d729a9256a460e334e8a05eeac1565524a0bb0",
+          "sourcePngSha256": "4a26337dbc0391a0bace829d4ca60d1caad505e8f2fafd12a10e590cffbd648c",
+          "webpSha256": "96e9c9864bc4c0e18e00b190d40d5c072f16d56ce07145d1175067ed2d2d7547",
           "webp": "light/payment-options.webp",
           "webp360": "light/payment-options-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "1d0c54629117ac3bdfba27718bbe8389704309bc03813e38d34dcc805a1290e7",
-          "webpSha256": "0ce2b64afe90e2d1742efe5104ac67264f843049e2942b1d5f5d8854cbffc3b8",
+          "sourcePngSha256": "ce61cf8d80498bab87868d9fd701a05f15d609f66c3637153d4b735951da1329",
+          "webpSha256": "d7b5acb1ab8cb57ce98c0212776e5af0e4844b39e5c8655671a14175d216250f",
           "webp": "dark/payment-options.webp",
           "webp360": "dark/payment-options-360.webp"
         }
@@ -380,14 +397,14 @@
       "id": "payment-complete",
       "themes": {
         "light": {
-          "sourcePngSha256": "342653557dd6dee55149f3979ebb5a596e10580eadb5e4decc39a745c83b551b",
-          "webpSha256": "dec6c3288b011904d2a8902913957f573371fba33afbc94b09fa5e4dc88d72a1",
+          "sourcePngSha256": "7969b2a50f0ad83232a2951bb185bd4d7d99be83da9657683dab384c0d05e6ac",
+          "webpSha256": "ebe975a981bde7628dcbadd200f2a8192745d50207cecc18b731d321f0139b1d",
           "webp": "light/payment-complete.webp",
           "webp360": "light/payment-complete-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "8e6d55c9c526dd9dba412dc77cade1d067a5bcb6f9db7d3c910cfa5ab208641e",
-          "webpSha256": "b28c57811c819f8e91f9717e499825a673d0193467b5eb80f8f7addd702c1705",
+          "sourcePngSha256": "218b0c00795764ea1fdb483a756553fdafc3168489ec3dbcb7fa5df6735983d3",
+          "webpSha256": "1df1b5e512dcdc06705b6e2dab61648eddb29c6de6e5085c70955bace72799e5",
           "webp": "dark/payment-complete.webp",
           "webp360": "dark/payment-complete-360.webp"
         }
@@ -397,14 +414,14 @@
       "id": "linked-expense",
       "themes": {
         "light": {
-          "sourcePngSha256": "34194243a4011f23844879e4f9e039d1fdfe4c9ba14b85e2427a0e7ad8c8b105",
-          "webpSha256": "e7a476f1c74b2db81b474724d763dbff98a2f1b1784d775031183f4a0419cf60",
+          "sourcePngSha256": "21406e74c998347de546dd1decca53360957e9ad4a110ee228366c877ef820ed",
+          "webpSha256": "7b6654910583614ee7b7c718725ac5080f6bede1bfef789dace96127cc489aef",
           "webp": "light/linked-expense.webp",
           "webp360": "light/linked-expense-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "1b05b5bb734d0ed89ef80e104231ad624f141485f286c271daf782f6508b5374",
-          "webpSha256": "319ea4845420baf969b95e5582627b5aeebd8b84f28833c7364a3b0d2427c308",
+          "sourcePngSha256": "164f9f19e3ab4260513ac4eea3065ea41a05ecbcbfcd69cf10583ddbff31d2f7",
+          "webpSha256": "8c91daff41ac89a4fe6d818982ab3acbfa55296b418069f268a5b37825de091d",
           "webp": "dark/linked-expense.webp",
           "webp360": "dark/linked-expense-360.webp"
         }
@@ -414,18 +431,24 @@
       "id": "after-payment",
       "themes": {
         "light": {
-          "sourcePngSha256": "66da476ce5da88056a7dc470a4bf29a64fcefd990e34d3250563d6cea753e2bb",
-          "webpSha256": "a70b10bba59122bb0702060834a61caeda64b075ffd5d5e26e8f06b73d86eb29",
+          "sourcePngSha256": "bcab193986a563187dc497ce96ab34757c204e84ae8e709a65a73197d0c84b20",
+          "webpSha256": "979b8d01f990511ac59d508ae5509e4f9d332177900a234609a7b908818e2011",
           "webp": "light/after-payment.webp",
           "webp360": "light/after-payment-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "b4b87fb3dd36d0bbf4f4f5395d0a69129a446351a142c7c42e202cf5b26c7317",
-          "webpSha256": "3675d3236e18d78c77de7d45fc2ff711e87a0453e43242ede2ddd3ad8447d5a4",
+          "sourcePngSha256": "c42f0ca429cd2adf47f24f167c0af005fa72016345236c8bd6c7fe49bd5ab025",
+          "webpSha256": "bae0138b6b9e5069dc7d37064866d378e22b60aded0d3ef64089cabe96c8391d",
           "webp": "dark/after-payment.webp",
           "webp360": "dark/after-payment-360.webp"
         }
       }
     }
-  ]
+  ],
+  "groceryTutorial": {
+    "expense": 1245,
+    "expensesBefore": 38103,
+    "expensesAfter": 39348,
+    "budgetRemainingAfter": 11652
+  }
 }

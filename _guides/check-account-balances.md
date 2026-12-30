@@ -13,11 +13,11 @@ Tap **Accounts** in the bottom navigation. Check the period at the top. Tap it t
 
 ## 2. Read the account card
 
-Find the account you want, such as **Everyday Bank**. Read its **Opening Balance**, **Period deposit**, **Period Withdrawal**, **Period Balance** and **Closing Balance**.
+Find the account you want, such as **Everyday Bank**. Read its **Closing balance**, **Opening**, **Money in**, **Money out** and **Net change**.
 
 Opening balance is the balance before the period. Period balance is the change during it. Closing balance combines the opening balance with that change. Deposits and withdrawals can include transfers between your accounts.
 
-{% include tutorial-screenshot.html screen="accounts" alt="Current Accounts screen with opening, period and closing balances for Everyday Bank, Savings and Cash Wallet" caption="Steps 1–2: check the period and read the account’s balances." %}
+{% include tutorial-screenshot.html screen="accounts" alt="Accounts cards showing opening and closing balances and net change for Everyday Bank, Savings and Cash Wallet" caption="Steps 1–2: check the period and read the account’s balances." %}
 
 ## 3. Open the account’s activity
 
