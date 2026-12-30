@@ -5,6 +5,9 @@ baseurl: ""
 markdown: kramdown
 permalink: pretty
 collections:
+  features:
+    output: true
+    permalink: /apps/met/features/:name/
   guides:
     output: true
     permalink: /apps/met/guides/:name/
@@ -16,6 +19,11 @@ defaults:
       path: ""
     values:
       layout: default
+  - scope:
+      path: ""
+      type: features
+    values:
+      layout: feature
   - scope:
       path: ""
       type: guides

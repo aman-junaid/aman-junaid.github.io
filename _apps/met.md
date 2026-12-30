@@ -27,10 +27,15 @@ features:
     guide: /apps/met/guides/review-upcoming-bills/
     action: Review upcoming bills
 ---
-<section class="met-hero wrap"><div><a class="back-link" href="{{ '/apps/' | relative_url }}">← All apps</a><p class="eyebrow"><span class="status-dot"></span> MET FOR ANDROID</p><h1>Know where your <em>money goes.</em></h1><p class="hero-description">Track expenses and income, see your account balances, and plan for bills with MET for Android.</p><div class="hero-actions"><a class="button primary" href="https://play.google.com/store/apps/details?id=com.slayeraj.expensetracker">Get MET on Google Play <span aria-hidden="true">↗</span></a><a class="text-link" href="{{ '/apps/met/guides/' | relative_url }}">Explore the guides</a></div></div>{% include met-screenshot.html screen="home" class="met-hero-screen" loading="eager" sizes="(max-width: 720px) 198px, 270px" alt="MET Home with winter artwork, December spending, budget remaining and demo transactions" %}</section>
+<section class="met-hero wrap"><div><a class="back-link" href="{{ '/apps/' | relative_url }}">← All apps</a><p class="eyebrow"><span class="status-dot"></span> MET FOR ANDROID</p><h1>Know where your <em>money goes.</em></h1><p class="hero-description">Track expenses and income, see your account balances, and plan for bills with MET for Android.</p><div class="hero-actions"><a class="button primary" href="https://play.google.com/store/apps/details?id=com.slayeraj.expensetracker">Get MET on Google Play <span aria-hidden="true">↗</span></a><a class="text-link" href="{{ '/apps/met/features/' | relative_url }}">Explore features</a></div></div>{% include met-screenshot.html screen="home" class="met-hero-screen" loading="eager" sizes="(max-width: 720px) 198px, 270px" alt="MET Home with winter artwork, December spending, budget remaining and demo transactions" %}</section>
 <section class="section wrap app-features" aria-labelledby="met-features-title">
   <h2 id="met-features-title">What you can do with MET</h2>
   {% include app-feature-cards.html product="met" %}
+</section>
+<section class="section wrap" id="features" aria-labelledby="met-feature-pages-title">
+  <h2 id="met-feature-pages-title">How MET features work</h2>
+  {% include met-feature-cards.html heading="h3" %}
+  <a class="arrow-link" href="{{ '/apps/met/features/' | relative_url }}">Browse all features <span aria-hidden="true">↗</span></a>
 </section>
 <section class="wrap closing" id="chatgpt">
   <div>
