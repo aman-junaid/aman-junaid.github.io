@@ -34,7 +34,7 @@ features:
 </section>
 <section class="section wrap" id="features" aria-labelledby="met-feature-pages-title">
   <h2 id="met-feature-pages-title">How MET features work</h2>
-  {% include met-feature-cards.html heading="h3" %}
+  {% include met-feature-cards.html heading="h3" limit=3 %}
   <a class="arrow-link" href="{{ '/apps/met/features/' | relative_url }}">Browse all features <span aria-hidden="true">↗</span></a>
 </section>
 <section class="wrap closing" id="chatgpt">

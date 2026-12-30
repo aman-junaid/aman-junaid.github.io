@@ -14,7 +14,7 @@ Sign in to MET and open the workspace picker. Choose **Create household** to sta
 
 ## Share part of a Personal expense
 
-Say you paid ₹1,200 for groceries and ₹800 was for the household. Save the full ₹1,200 in Personal, then open the saved expense and choose **Share with household**. Review the description, enter ₹800, and choose a Household category. MET adds a separate ₹800 expense to the Household ledger. Your Personal expense stays at ₹1,200.
+Say you paid ₹1,200 for groceries and ₹800 was for the household. [Save the full ₹1,200 in Personal]({{ '/apps/met/guides/add-an-expense/' | relative_url }}), then open the saved expense and choose **Share with household**. Review the description, enter ₹800, and choose a Household category. MET adds a separate ₹800 expense to the Household ledger. Your Personal expense stays at ₹1,200.
 
 Active members can see the shared amount, date, description, category, and who paid and recorded it. Personal account details, private notes and labels, original SMS messages, and receipt photos stay out of the copy. Any notes or labels added in Household are visible to active members.
 

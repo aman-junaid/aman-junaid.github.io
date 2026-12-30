@@ -19,7 +19,7 @@ Tap the period control and select the month you want to inspect. Use the arrows 
 
 Keep **Overview** selected. Under **Spending by category**, compare each category’s amount and percentage of the period’s total expenses.
 
-The sample shows **Rent: ₹18,000 (46%)** and **Groceries: ₹8,920 (23%)**. These are shares of recorded expenses, rather than percentages of income or of a category budget.
+The sample shows **Rent: ₹18,000 (45%)** and **Groceries: ₹8,920 (22%)**. These are shares of recorded expenses, rather than percentages of income or of a category budget.
 
 {% include tutorial-screenshot.html screen="insights" alt="Insights Expense view showing category amounts and shares, led by Rent and Groceries" caption="Steps 1–3: compare the categories contributing to the selected month’s expenses." %}
 

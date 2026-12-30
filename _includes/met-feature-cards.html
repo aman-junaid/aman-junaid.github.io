@@ -1,6 +1,6 @@
 {% assign met_features = site.features | sort: 'order' %}
 <div class="guide-grid">
-  {% for feature in met_features %}
+  {% for feature in met_features limit: include.limit %}
     <a class="guide-card" href="{{ feature.url | relative_url }}">
       <{{ include.heading }}>{{ feature.title | escape }}</{{ include.heading }}>
       <p>{{ feature.description | escape }}</p>

@@ -227,18 +227,19 @@
       "id": "accounts",
       "themes": {
         "light": {
-          "sourcePngSha256": "50083fc48d3cf3b1dd6243b3181f5cc9452063b95be7b0809f5b9b1f7cb302b3",
-          "webpSha256": "15ece4f9d5102f25d88056b19655bfa19e2f5a05d4aebb38aa2df82f3589d079",
+          "sourcePngSha256": "365bc7d1a93f748590d0f7bac87c38803bcb555feae5b5d25f747d6c7fc505d3",
+          "webpSha256": "5c2a994a3fbfe3687ffcb60b5524df3dc8720e1adb927022adb19d8819320226",
           "webp": "light/accounts.webp",
           "webp360": "light/accounts-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "88cbecb52b99e3f8c81955a39f6dfbd71fa8df633f0d54ad8b192fbed79e9852",
-          "webpSha256": "1a8076271db07d8a876f4c8c39757b535b990f05ebbd6a119b8df908b63a459c",
+          "sourcePngSha256": "f001b3a1f96c99c4b640fd82d64bab747dbae1854fe1210f2425ab64728b0b78",
+          "webpSha256": "c3566ddf0a56f0836fb8b30f3b4d3a7d7160a608265034ed6b7ef59b27e7baca",
           "webp": "dark/accounts.webp",
           "webp360": "dark/accounts-360.webp"
         }
-      }
+      },
+      "emulator": "Website (isolated 720 × 1600 demo AVD, latest local accent colors)"
     },
     {
       "id": "account-detail",
@@ -261,18 +262,19 @@
       "id": "insights",
       "themes": {
         "light": {
-          "sourcePngSha256": "ffab10f3d3af2f55c2d78e664309dec4bced40f072fa94433b9450b8511bf774",
-          "webpSha256": "3f1cf9b690ffa36ceb9b78be5a4a7631695d66f5b588fe0c92e5975ee9f34f9d",
+          "sourcePngSha256": "7eb35654bc1e49fcfc387c6a2a3ddd383a7799eef85650792f4f78d4b6fb1d83",
+          "webpSha256": "bf405669a040783b6692db19c6d4092d579a5dfc9483e54aec5c7a326064ee0e",
           "webp": "light/insights.webp",
           "webp360": "light/insights-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "2366a57fdfbead9cc60f53d75a88cc665482eaea3c4dad36a8baa286d2ed9902",
-          "webpSha256": "58669d3097fcdee364945d1afc16ca0f5cd5c26197e0c3f989103a29b6215cac",
+          "sourcePngSha256": "c23cabdad71fde0e1975109ea507361bfb22b9ce90d5a875d80d2630c5a9c56a",
+          "webpSha256": "0e36c8591ab90d977139c05aaa1b4ad46213a12519f8c21ddff395a845017f04",
           "webp": "dark/insights.webp",
           "webp360": "dark/insights-360.webp"
         }
-      }
+      },
+      "emulator": "Website (isolated 720 × 1600 demo AVD, latest local accent colors)"
     },
     {
       "id": "previous-month",
@@ -295,18 +297,19 @@
       "id": "spending-trends",
       "themes": {
         "light": {
-          "sourcePngSha256": "e59586186f331c0a3c225dbcbdfa37eda1209de17c1bc5b6e1d4bd5862de2366",
-          "webpSha256": "7cd4535ff1ce51ca7b74039ba20651640101353acfba822732fe1cfe28dd4c1c",
+          "sourcePngSha256": "dcf609f47337dcbb98d49d2cd6fb3d291d18f96237f28a626a56f94b1f99429b",
+          "webpSha256": "ec83af02f33c7a70d0d8c4c01f327cbb1be4c161e5909bcf97bd416b90a241a3",
           "webp": "light/spending-trends.webp",
           "webp360": "light/spending-trends-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "06787bafa5cf86e5e42a4a1034e111dcedec24b7413d91cc1349145d5ee78a3a",
-          "webpSha256": "a8030b9f6f2b3a20d64e4bfaf9618576070fd711508b25a93d53499ae35035f8",
+          "sourcePngSha256": "dc3681b04c9e8ca6c490225dd2d8100b62eac0ab926dd0821626060ad7af01f1",
+          "webpSha256": "ba48420d28a74cbf60738f9cc1b870f7b1af0907d5dc3d94b20866066da4f58f",
           "webp": "dark/spending-trends.webp",
           "webp360": "dark/spending-trends-360.webp"
         }
-      }
+      },
+      "emulator": "Website (isolated 720 × 1600 demo AVD, latest local accent colors)"
     },
     {
       "id": "exact-monthly-amounts",
@@ -329,18 +332,19 @@
       "id": "budgets",
       "themes": {
         "light": {
-          "sourcePngSha256": "b2277864f5661e753feb877de346280577aca3df3aece591b7aeb97fe116b6b7",
-          "webpSha256": "573718197cde1b38f4d2651e61c41b41a7120e5b126540d403d99f74523541db",
+          "sourcePngSha256": "8a0ab25d0c9bdec03080d8f8295eb8dfa162bf0e0edfc3a3de41ecb97a728e6f",
+          "webpSha256": "cddebb9959f240efcf3066aaf9a2eb44d05887254740d72a80e26bb7dbe9c8d9",
           "webp": "light/budgets.webp",
           "webp360": "light/budgets-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "87ead52581731fadc5e4ee18af4e7015300ffb064911e79e1dc46ca5cd44a39a",
-          "webpSha256": "e07223e18f30f259fc9cf8bb88d5bd153635ef32d77ba82c9f2b8dc79a28661f",
+          "sourcePngSha256": "84c93860305c77cd337fc9a3edcb0980bffc9b9d3614196f36a4658ca9541c3b",
+          "webpSha256": "21e3567e5f91b61ee9213ee30e72217af207c99961ee117c01c2aa668225cbf9",
           "webp": "dark/budgets.webp",
           "webp360": "dark/budgets-360.webp"
         }
-      }
+      },
+      "emulator": "Website (isolated 720 × 1600 demo AVD, latest local accent colors)"
     },
     {
       "id": "budget-transactions",
@@ -363,18 +367,19 @@
       "id": "scheduled",
       "themes": {
         "light": {
-          "sourcePngSha256": "2404c277be7607daf65f6f07fe29882b6516cec094ea31dfccec8dd399a0bc2e",
-          "webpSha256": "4b13ac3607cae560a8ca834e92e7172a835ab77810f21d78d172ba9672e24c15",
+          "sourcePngSha256": "53e9dc4bea49131ab02101bc07c5b9ffaddf762ac771af14cba1f9a5dbc0b26d",
+          "webpSha256": "c2d3140933cceae7132dc3c17f76d08b7df0e590e2f7fdb2a0de3f974ccf235a",
           "webp": "light/scheduled.webp",
           "webp360": "light/scheduled-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "f8d0872521d9f4737d72a9c6af7a0ee63941d58fe8644f3e89cfc7e8b77f3a88",
-          "webpSha256": "b1c55113195ba594d3faebc710553758bc05df72a248b39953fd999fbb6256af",
+          "sourcePngSha256": "0d59fd70182161768c1a04bcda1bd8b9b94c87020b9dfd435616a13c97eeb6a1",
+          "webpSha256": "d9e0b0773facf075abaae3da8ec931a312b53bd5c64c52264bf1a1475ef6e6f6",
           "webp": "dark/scheduled.webp",
           "webp360": "dark/scheduled-360.webp"
         }
-      }
+      },
+      "emulator": "Website (isolated 720 × 1600 demo AVD, latest local accent colors)"
     },
     {
       "id": "payment-options",
@@ -449,54 +454,95 @@
       "source": "MET 9.0 emulator fixture with fictional Household records",
       "themes": {
         "light": {
-          "sourcePngSha256": "45934e96520fcfbac822a179bf8a8d8148ca76ea0b8832685f5bf7e3b504198a",
-          "webpSha256": "f6daafbf06997618019d3e11790687aa8c0b1d3e902793b629594a8ab20f08f2",
+          "sourcePngSha256": "444c1cf578e105ecf3cbfec6249e8e8b3e8efd8300ed1220b6d5e10002eb152c",
+          "webpSha256": "0836504be517ac04cc10ebf680125a6e99c78e9ee438b4e71dd564c6c061698b",
           "webp": "light/household.webp",
           "webp360": "light/household-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "b0b03542685991158a3307a8f5870c093b577299ed0f745e2ee054cf8f5d2193",
-          "webpSha256": "4c44ec62f439edaa83b1d239aa53c1f1e05ce4420105d11582d0a412ffdba160",
+          "sourcePngSha256": "37fffc07acc2dd13f3dbf150a4bca9fd919898796b9497ce9c0cc21b4beac1c7",
+          "webpSha256": "c712f230f24474b0f125d160ef6e7b50cee8388483c5dde6722af116a86a92be",
           "webp": "dark/household.webp",
           "webp360": "dark/household-360.webp"
         }
-      }
+      },
+      "emulator": "Website (isolated 720 × 1600 demo AVD, latest local accent colors)"
     },
     {
       "id": "household-expense",
       "source": "MET 9.0 emulator fixture with fictional Household records",
       "themes": {
         "light": {
-          "sourcePngSha256": "958cc0bb1276cfab2bb6e91d4f169f58eae24e72c6a5b63ea6bbd32a865a99ab",
-          "webpSha256": "ddf9291ae8a542b4e019eba8ddc807b91bf39e34c30af3a615e44c6b6a585835",
+          "sourcePngSha256": "be12206c45055531df83d6c2dc8058b282fc6cc142f7dd7bb91c7c1cd928e672",
+          "webpSha256": "077ea737e1e6c8073bfffb51d18ca5885af7307823152d80209ec74195bb3173",
           "webp": "light/household-expense.webp",
           "webp360": "light/household-expense-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "dbfb6036bed9ce2a02346c74c15fb7f5ddf2d3243994b4112954e0af07e512a9",
-          "webpSha256": "701e86f9236e51fa097bde81a21b2ed514602243d88f2a1dbf9fd9053a3711d0",
+          "sourcePngSha256": "92c5408ccd5756f9634bc57660873552e324757da389f656968efece963eb685",
+          "webpSha256": "21d961e8627f6b6117b8a462d948fd48054e8c1c59a916fa534ae9dd4e783d08",
           "webp": "dark/household-expense.webp",
           "webp360": "dark/household-expense-360.webp"
         }
-      }
+      },
+      "emulator": "Website (isolated 720 × 1600 demo AVD, latest local accent colors)"
     },
     {
       "id": "cloud-sync",
       "source": "MET 9.0 emulator fixture with simulated sync status",
       "themes": {
         "light": {
-          "sourcePngSha256": "bccb9b3d2e2f37004805a1da9f16cc68eeff6938bb50cd88f6fdabc7f59e06f9",
-          "webpSha256": "b81fdd43dfb051afa02017b74ff3da671be6db9919c7709dd594b42ae13725b7",
+          "sourcePngSha256": "2172161ca2ff1ae7b805888bcd69055885833dcb8cc70705a79c569bd81243e5",
+          "webpSha256": "6b9e964602c5fa4036f3192f7550e770baaf640022a548344a3269a6db08d6d4",
           "webp": "light/cloud-sync.webp",
           "webp360": "light/cloud-sync-360.webp"
         },
         "dark": {
-          "sourcePngSha256": "866bc3dd14c190ab7578cd95143da5aa0edd3b6d14173f6d56838e2f29d94b32",
-          "webpSha256": "5cf05dbe22d7dccdc419951e4a563ebde05e4b61cd6e3ab7f73aa44c4b42bdda",
+          "sourcePngSha256": "caa64387dd7dd425c105bad5e89cedde91125a93509d6a65296e93a399f9e7ba",
+          "webpSha256": "65293a2079e75bfaf1ff2ee7f56a352dd632fc0448c405944b6f4378f2a15211",
           "webp": "dark/cloud-sync.webp",
           "webp360": "dark/cloud-sync-360.webp"
         }
-      }
+      },
+      "emulator": "Website (isolated 720 × 1600 demo AVD, latest local accent colors)"
+    },
+    {
+      "id": "sms-review",
+      "themes": {
+        "light": {
+          "sourcePngSha256": "4bab8bdc15e938c643accbed1e2de9be0af1f27d7b67c421fd9ba97119a8441c",
+          "webpSha256": "df2e66e0829d0db67d95e621960c7b191a11ad6d7111c82037e8822dacf39286",
+          "webp": "light/sms-review.webp",
+          "webp360": "light/sms-review-360.webp"
+        },
+        "dark": {
+          "sourcePngSha256": "6cac4dfb06084527066db1a1392ad911d35551277a45acee65405ba41cb35135",
+          "webpSha256": "4862895a227c4c104c3337cdc304992eee7f9eba1388c00d050d3ea91c093b13",
+          "webp": "dark/sms-review.webp",
+          "webp360": "dark/sms-review-360.webp"
+        }
+      },
+      "emulator": "Website (isolated 720 × 1600 demo AVD, latest local accent colors)",
+      "source": "Fictional pending transaction from the MET SMS review test fixture"
+    },
+    {
+      "id": "sms-draft",
+      "themes": {
+        "light": {
+          "sourcePngSha256": "e96b93caeed40787c4f7addfd5899b0aad6fa94bffa437438ed5dcd79dcaecad",
+          "webpSha256": "536335308534b91fd367936c67acbd7397154065937b71c24e65713f9d89b992",
+          "webp": "light/sms-draft.webp",
+          "webp360": "light/sms-draft-360.webp"
+        },
+        "dark": {
+          "sourcePngSha256": "5a0cc8e5e4a9848f96c2b4411242200425992a17ec599c144b4517cccae6e6c5",
+          "webpSha256": "59567048b6d9c8dce09fbe5b15579a5d9c36f24b20ac9fe1e19df3de89a8b13c",
+          "webp": "dark/sms-draft.webp",
+          "webp360": "dark/sms-draft-360.webp"
+        }
+      },
+      "emulator": "Website (isolated 720 × 1600 demo AVD, latest local accent colors)",
+      "source": "Fictional pending transaction from the MET SMS review test fixture"
     }
   ],
   "groceryTutorial": {
